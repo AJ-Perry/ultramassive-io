@@ -2,9 +2,12 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2306080D'/%3E%3Cpath d='M4 16H12M12 16 24 6M12 16H28M12 16 24 26' fill='none' stroke='%23F59E0B' stroke-width='2.6' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="canonical" href="https://ultramassive.ml/">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="A.R.E. v5.1 // Autotelic Routing Engine & Sovereign Decision Layer — DOC-ARE-001 REV 3.1. Deterministic sovereign routing with conformal calibration, hard geopolitical boundaries and pre-route anti-autophagy. Zero trackers, zero cookies, zero external libraries.">
 <title>A.R.E. v5.1 // Autotelic Routing Engine &amp; Sovereign Decision Layer</title>
+<meta name="claude:search" content="UltraMassive ecosystem site ultramassive.ml">
 <style>
 /* ============ A.R.E. VISUAL SYSTEM · DOC-ARE-001 REV 3.1 ============ */
 :root{
@@ -250,6 +253,7 @@ footer .motto{font-family:var(--serif);font-style:italic;font-size:14px;color:va
 .footlink:hover{color:var(--cy);border-color:var(--cy)}
 details.dispatch{margin-top:10px;border:1px dashed var(--line);border-radius:8px;padding:8px 10px}
 details.dispatch summary{cursor:pointer;font-size:9.5px;color:var(--dim);letter-spacing:.1em}
+@media(max-width:640px){.card,.hero-grid>*,.labgrid>*,.life-grid>*,.court-grid>*,.econ-grid>*,.bus-grid>*,.id-grid>*{min-width:0}.pill{white-space:normal;max-width:100%;text-align:left}}
 </style>
 </head>
 <body>
@@ -266,7 +270,7 @@ details.dispatch summary{cursor:pointer;font-size:9.5px;color:var(--dim);letter-
     <span class="tstat">BLOCKED (Ωgeo) <b id="tBlocked">0</b></span>
     <span class="tstat">QUARANTINED (HIII) <b id="tQuar">0</b></span>
     <button id="tRoot" class="tbtn" title="Click to copy full RFC 6962 root">MERKLE …</button>
-    <button id="busBadge" class="tbtn" title="um-ecosystem-bus-v3">BUS LIVE · BC</button>
+    <button id="busBadge" class="tbtn" title="um-ecosystem-bus-v3">BUS LIVE</button>
     <button id="egressBadge" class="tbtn" title="Runtime egress watchdog — click to inspect">EGRESS: 0 EXTERNAL</button>
     <button id="policyBtn" class="tbtn">[POLICY]</button>
     <button id="cmdkBtn" class="tbtn" title="Command palette">[⌘K]</button>
@@ -517,7 +521,7 @@ details.dispatch summary{cursor:pointer;font-size:9.5px;color:var(--dim);letter-
         <button id="simTamperBtn" class="btn btn-cr">Simulate Tamper</button>
       </div>
       <div class="verdict" id="handoffResult">Incoming edges from ultramassiveml.io or aperx.ultramassiveml.io are re-verified end-to-end: UM-CANON-1 SHA-256, ECDSA, WOTS+ and Merkle inclusion against the sender’s root. Valid imports spotlight in FIG. 0; mismatches are recorded as BREACH.</div>
-      <div class="note">BroadcastChannel peers appear in the top-bar BUS badge. Open a second tab to watch decisions cross the bus live.</div>
+      <div class="note">Connected sites are counted in the top-bar BUS badge. Open AperX and A.R.E. from Control to watch decisions cross between the three sites.</div>
     </div>
 
     <div class="card">
@@ -555,7 +559,7 @@ details.dispatch summary{cursor:pointer;font-size:9.5px;color:var(--dim);letter-
 
 <!-- ================= §06 ALLIANCE (PASS 2 · FULL) ================= -->
 <section id="alliance">
-  <div class="sechead"><span class="k">§06</span><h2>Alliance Governance (Simon Global × J.U.L.E.S. HR-OS™), UCAN, Vault &amp; SDK</h2>
+  <div class="sechead"><span class="k">§06</span><h2>Alliance Governance (Simon Global × J.U.L.E.S. HR-OS™, placeholder partner), UCAN, Vault &amp; SDK</h2>
     <button class="pill p-live" data-bench="live-crypto">CLIENT-CRYPTO LIVE</button>
     <button class="pill p-formal" data-bench="formal">FORMAL INVARIANT · REV 3.1</button></div>
   <p class="secsub">Capability-attenuating delegation, a Pearl do(X) counterfactual twin with an anytime-valid EEOC 1.00× adverse-impact-ratio circuit breaker, and a RAM-default encrypted vault recoverable only through a real 2-of-3 Shamir quorum over GF(256).</p>
@@ -653,7 +657,7 @@ details.dispatch summary{cursor:pointer;font-size:9.5px;color:var(--dim);letter-
 
 <!-- ================= §07 SELF-TEST / LEGAL / NDA (PASS 2 · FULL) ================= -->
 <section id="audit-nda">
-  <div class="sechead"><span class="k">§07</span><h2>10-Check State-Isolated Self-Test Suite, Legal Policy Notices &amp; Mutual 2-Way NDA</h2>
+  <div class="sechead"><span class="k">§07</span><h2>12-Check State-Isolated Self-Test Suite, Legal Policy Notices &amp; Mutual 2-Way NDA</h2>
     <button class="pill p-live" data-bench="live-crypto">CLIENT-CRYPTO LIVE</button>
     <button class="pill p-formal" data-bench="formal">FORMAL INVARIANT · REV 3.1</button></div>
   <p class="secsub">Ship nothing on faith. The suite re-executes every core invariant live in your browser — each assertion isolated in its own try/catch, and all mutable router/gateway/ledger/AIR state is snapshotted and restored so the suite never leaves residual test blocks, breaches or altered lockouts in the live UI.</p>
@@ -711,7 +715,7 @@ details.dispatch summary{cursor:pointer;font-size:9.5px;color:var(--dim);letter-
       <button class="footlink" id="footerSelfTestBtn">SELF-TEST</button>
       <button class="footlink" id="footerCmdkBtn">⌘K PALETTE</button>
     </div>
-    <div class="note">© 2026 UltraMassive Advanced Scientific Research Corp · Autosymbotic Division. Simon Global × J.U.L.E.S. HR-OS™ alliance governance. All specifications subject to final legal counsel review.</div>
+    <div class="note">© 2026 UltraMassive Advanced Scientific Research Corp · Autosymbotic Division. Simon Global × J.U.L.E.S. HR-OS™ is a placeholder partner, not confirmed. All specifications subject to final legal counsel review.</div>
   </div>
 </footer>
 
@@ -768,9 +772,9 @@ details.dispatch summary{cursor:pointer;font-size:9.5px;color:var(--dim);letter-
         <label class="chkline"><input type="checkbox" id="ndaCommitChk" checked> <span>Commit a PII-redacted, hash-only attestation edge to the ledger (sourceSurface: um-nda-2way-2026). No names, emails or scope text are ever committed.</span></label>
         <details class="dispatch">
           <summary>NDA_DISPATCH_ENDPOINT (advanced · default "" → mailto fallback)</summary>
-          <label class="f" for="ndaEndpoint">POST endpoint (credentials: "omit")</label>
-          <input type="text" id="ndaEndpoint" value="" placeholder="https://ultramassiveml.io/api/nda-dispatch">
-          <div class="btnrow"><button class="btn btn-sm btn-cy" id="ndaEndpointPreset">USE https://ultramassiveml.io/api/nda-dispatch</button></div>
+          <label class="f" for="ndaEndpoint">POST endpoint · off: this page blocks all network requests (connect-src none)</label>
+          <input type="text" id="ndaEndpoint" disabled value="" placeholder="https://ultramassiveml.io/api/nda-dispatch">
+          <div class="btnrow"><button class="btn btn-sm btn-cy" id="ndaEndpointPreset" disabled>SEND BY EMAIL INSTEAD</button></div>
           <p class="note">Exact Worker JSON schema: { documentId, executedUtc, counterparty, canonicalNdaText, clientDigestSha256, signerMode, signatureB64, publicKeyJwk, pqEnvelopeMeta, _hp: "" }. Any failure falls back to a pre-filled mailto:info@ultramassiveml.io. An external POST is user-initiated and visible in the egress watchdog.</p>
         </details>
         <div class="btnrow">
@@ -792,8 +796,454 @@ details.dispatch summary{cursor:pointer;font-size:9.5px;color:var(--dim);letter-
 <div id="toasts" aria-live="polite"></div>
 
 <script>
+/* ================================================================
+   um-link.js · shared ecosystem core for UltraMassive REV 3.2
+   Built into each of the three sites by build.mjs, which fills in the
+   web addresses from sites.json.
+   One implementation of: strict RFC 8785 canonical form, RFC 6962
+   Merkle, WOTS+ seal, ECDSA/WebAuthn verification, signer binding,
+   key enrolment, the UM-PSYCHE-1 kernel and the shared governor gate.
+   ================================================================ */
+const UMLink = (() => {
+  'use strict';
+  const te = new TextEncoder(), td = new TextDecoder();
+  const utf8 = s => te.encode(s);
+  const hex = b => Array.from(b, x => x.toString(16).padStart(2, '0')).join('');
+  const unhex = h => { const a = new Uint8Array(h.length / 2); for (let i = 0; i < a.length; i++) a[i] = parseInt(h.slice(2 * i, 2 * i + 2), 16); return a; };
+  const cat = (...arrs) => { let n = 0; for (const a of arrs) n += a.length; const o = new Uint8Array(n); let p = 0; for (const a of arrs) { o.set(a, p); p += a.length; } return o; };
+  const sha256 = async b => new Uint8Array(await crypto.subtle.digest('SHA-256', b));
+  const sha256Hex = async b => hex(await sha256(b));
+  const b64urlEnc = b => { let s = ''; for (let i = 0; i < b.length; i++) s += String.fromCharCode(b[i]); return btoa(s).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''); };
+  const b64urlDec = s => { s = s.replace(/-/g, '+').replace(/_/g, '/'); while (s.length % 4) s += '='; const bin = atob(s); const b = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) b[i] = bin.charCodeAt(i); return b; };
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+  /* ---------- canonical form: strict RFC 8785 plus the bps guard ----------
+     Strings are never rewritten (no NFC), nothing nested is dropped, lone surrogates
+     and cycles are refused. Only undefined object members are skipped, as JSON does. */
+  function validateBps(v) {
+    if (!Array.isArray(v) || v.length !== 2) throw new TypeError('UM_CANON_ERR');
+    const [n, p] = v;
+    if (!Number.isInteger(n) || !Number.isInteger(p) || n < 0 || p < n || p > 10000) throw new TypeError('UM_CANON_ERR');
+  }
+  const wellFormed = s => !/[\uD800-\uDBFF](?![\uDC00-\uDFFF])|(?<![\uD800-\uDBFF])[\uDC00-\uDFFF]/.test(s);
+  function canon(value) {
+    const path = new Set();
+    function str(s) { if (!wellFormed(s)) throw new TypeError('UM_CANON_ERR'); return JSON.stringify(s); }
+    function ser(x) {
+      if (x === null) return 'null';
+      switch (typeof x) {
+        case 'number': if (!Number.isFinite(x)) throw new TypeError('UM_CANON_ERR'); return JSON.stringify(x === 0 ? 0 : x);
+        case 'string': return str(x);
+        case 'boolean': return x ? 'true' : 'false';
+        case 'object': break;
+        default: throw new TypeError('UM_CANON_ERR');
+      }
+      if (path.has(x)) throw new TypeError('UM_CANON_ERR');
+      path.add(x);
+      let out;
+      if (Array.isArray(x)) out = '[' + x.map(e => e === undefined ? 'null' : ser(e)).join(',') + ']';
+      else out = '{' + Object.keys(x).filter(k => x[k] !== undefined).sort().map(k => {
+        if (k === 'conformalBps') validateBps(x[k]);
+        return str(k) + ':' + ser(x[k]);
+      }).join(',') + '}';
+      path.delete(x);
+      return out;
+    }
+    if (value === undefined) throw new TypeError('UM_CANON_ERR');
+    return ser(value);
+  }
+  /* Record form: the record's own top-level payloadHash is not part of its preimage. */
+  function canonRecord(v) {
+    if (v && typeof v === 'object' && !Array.isArray(v) && 'payloadHash' in v) { const { payloadHash, ...rest } = v; return canon(rest); }
+    return canon(v);
+  }
+
+  const merkle6962 = (() => {
+    const split = n => 2 ** Math.floor(Math.log2(n - 1)); /* largest power of 2 < n, n>=2 */
+    const leafHash = async leafStr => sha256Hex(cat(Uint8Array.of(0x00), utf8(leafStr)));
+    const nodeHash = async (lHex, rHex) => sha256Hex(cat(Uint8Array.of(0x01), unhex(lHex), unhex(rHex)));
+    async function build(leaves) {
+      const leafHashes = []; for (const l of leaves) leafHashes.push(await leafHash(l));
+      const memo = new Map();
+      async function range(lo, hi) {
+        const n = hi - lo;
+        if (n === 1) return leafHashes[lo];
+        const key = lo + ':' + hi;
+        if (memo.has(key)) return memo.get(key);
+        const k = split(n);
+        const h = await nodeHash(await range(lo, lo + k), await range(lo + k, hi));
+        memo.set(key, h); return h;
+      }
+      const root = leaves.length ? await range(0, leaves.length) : await sha256Hex(new Uint8Array(0));
+      return { size: leaves.length, leaves: leaves.slice(), leafHashes, root, range };
+    }
+    async function getInclusionProof(tree, index) {
+      if (!Number.isInteger(index) || index < 0 || index >= tree.size) throw new RangeError('UM_MERKLE_INDEX');
+      const path = [];
+      async function rec(m, lo, hi) {
+        const n = hi - lo; if (n === 1) return;
+        const k = split(n);
+        if (m < k) { await rec(m, lo, lo + k); path.push(await tree.range(lo + k, hi)); }
+        else { await rec(m - k, lo + k, hi); path.push(await tree.range(lo, lo + k)); }
+      }
+      await rec(index, 0, tree.size);
+      return { index, size: tree.size, path, root: tree.root };
+    }
+    async function verifyInclusionProof(leafStr, index, size, path, rootHex) {
+      if (!Number.isInteger(size) || size < 1 || !Number.isInteger(index) || index < 0 || index >= size) return false;
+      if (!Array.isArray(path)) return false;
+      const p = path.slice();
+      async function rec(m, n, leafH) {
+        if (n === 1) return leafH;
+        const k = split(n);
+        const sib = p.pop();
+        if (sib === undefined) throw new Error('UM_MERKLE_PATH');
+        if (m < k) return nodeHash(await rec(m, k, leafH), sib);
+        return nodeHash(sib, await rec(m - k, n - k, leafH));
+      }
+      try { const got = await rec(index, size, await leafHash(leafStr)); return p.length === 0 && got === rootHex; }
+      catch { return false; }
+    }
+    return { build, getInclusionProof, verifyInclusionProof, leafHash, split };
+  })();
+
+  const wotsPQ = (() => {
+    const W = 16, LEN1 = 64, LEN2 = 3, LEN = 67, MAX = 15;
+    async function makeMasks(seed) {
+      const jobs = [];
+      for (let i = 0; i < LEN; i++) for (let j = 0; j < MAX; j++) jobs.push(sha256(cat(seed, Uint8Array.of(i, j))));
+      const flat = await Promise.all(jobs);
+      const m = []; for (let i = 0; i < LEN; i++) m.push(flat.slice(i * MAX, (i + 1) * MAX));
+      return m;
+    }
+    async function chain(x, masks, i, start, steps) {
+      let cur = x.slice();
+      for (let j = start; j < start + steps; j++) {
+        const z = cur.slice(); const bm = masks[i][j];
+        for (let k = 0; k < 32; k++) z[k] ^= bm[k];
+        cur = await sha256(z);
+      }
+      return cur;
+    }
+    function digits(hashBytes) {
+      const d = []; let sum = 0;
+      for (const b of hashBytes) { const hi = b >> 4, lo = b & 15; d.push(hi, lo); sum += (15 - hi) + (15 - lo); }
+      d.push((sum >> 8) & 15, (sum >> 4) & 15, sum & 15); /* checksum, 3 base-16 nibbles, max 960 */
+      return d;
+    }
+    async function keygen() {
+      const pubSeed = crypto.getRandomValues(new Uint8Array(32));
+      const sk = []; for (let i = 0; i < LEN; i++) sk.push(crypto.getRandomValues(new Uint8Array(32)));
+      const masks = await makeMasks(pubSeed);
+      const pks = await Promise.all(sk.map((s, i) => chain(s, masks, i, 0, MAX)));
+      const pkRoot = await sha256Hex(cat(Uint8Array.of(0x02), ...pks));
+      return { sk, pubSeed, pkRoot, masks };
+    }
+    async function sign(msgHashHex, kp) {
+      const d = digits(unhex(msgHashHex));
+      const masks = kp.masks || await makeMasks(kp.pubSeed);
+      const sig = await Promise.all(kp.sk.map((s, i) => chain(s, masks, i, 0, d[i])));
+      return { alg: 'WOTS+-SHA256-w16', w: W, chains: LEN, pubSeed: hex(kp.pubSeed), wotsPkRoot: kp.pkRoot, msgHash: msgHashHex, sig: sig.map(hex) };
+    }
+    async function verify(msgHashHex, meta) {
+      try {
+        if (!meta || meta.alg !== 'WOTS+-SHA256-w16' || !Array.isArray(meta.sig) || meta.sig.length !== LEN) return false;
+        if (meta.msgHash !== msgHashHex) return false;
+        const d = digits(unhex(msgHashHex));
+        const masks = await makeMasks(unhex(meta.pubSeed));
+        const cand = await Promise.all(meta.sig.map((s, i) => chain(unhex(s), masks, i, d[i], MAX - d[i])));
+        const root = await sha256Hex(cat(Uint8Array.of(0x02), ...cand));
+        return root === meta.wotsPkRoot;
+      } catch { return false; }
+    }
+    /* Rebuild the public root a signature implies for any digest (used to show a tamper changes it). */
+    async function reconstruct(msgHashHex, meta) {
+      const d = digits(unhex(msgHashHex)); const masks = await makeMasks(unhex(meta.pubSeed));
+      return sha256Hex(cat(Uint8Array.of(0x02), ...await Promise.all(meta.sig.map((s, i) => chain(unhex(s), masks, i, d[i], MAX - d[i])))));
+    }
+    function tamperSig(meta) { const m = JSON.parse(JSON.stringify(meta)); const b = unhex(m.sig[0]); b[0] ^= 0x01; m.sig[0] = hex(b); return m; }
+    return { keygen, sign, verify, reconstruct, tamperSig, params: { w: W, len1: LEN1, len2: LEN2, len: LEN, maxSteps: MAX } };
+  })();
+
+  function derToRaw(der) {
+    let p = 2; if (der[1] & 0x80) p = 2 + (der[1] & 0x7f);
+    if (der[p] !== 0x02) throw new Error('DER_R');
+    const rl = der[p + 1]; let r = der.slice(p + 2, p + 2 + rl); p = p + 2 + rl;
+    if (der[p] !== 0x02) throw new Error('DER_S');
+    const sl = der[p + 1]; let s = der.slice(p + 2, p + 2 + sl);
+    while (r.length > 32) r = r.slice(1);
+    while (s.length > 32) s = s.slice(1);
+    const out = new Uint8Array(64); out.set(r, 32 - r.length); out.set(s, 64 - s.length);
+    return out;
+  }
+  async function verifyBundle(bytes, b) {
+    try {
+      if (!b || !b.sig || !b.pubJwk) return false;
+      const key = await crypto.subtle.importKey('jwk', b.pubJwk, { name: 'ECDSA', namedCurve: 'P-256' }, false, ['verify']);
+      if (b.mode === 'WEBAUTHN') {
+        if (!b.authData || !b.clientDataJSON) return false;
+        const digest = await sha256(bytes);
+        const cdObj = JSON.parse(b.clientDataJSON);
+        if (cdObj.type !== 'webauthn.get' || cdObj.challenge !== b64urlEnc(digest)) return false;
+        const signed = cat(unhex(b.authData), await sha256(utf8(b.clientDataJSON)));
+        return await crypto.subtle.verify({ name: 'ECDSA', hash: 'SHA-256' }, key, derToRaw(unhex(b.sig)), signed);
+      }
+      return await crypto.subtle.verify({ name: 'ECDSA', hash: 'SHA-256' }, key, unhex(b.sig), bytes);
+    } catch { return false; }
+  }
+
+  var UM_PSYCHE_1=(function(){
+  'use strict';
+  function ci(v){v=Math.floor(Number(v));return isFinite(v)?v:0;}
+  function cb(v){v=ci(v);return v<0?0:(v>10000?10000:v);}
+  function normalize(raw){
+  raw=raw||{};
+  var nBps=cb(raw.nBps),piBps=cb(raw.piBps);
+  if(piBps<nBps)piBps=nBps;
+  return{nBps:nBps,piBps:piBps,gammaBps:Math.max(10000,ci(raw.gammaBps)),complexityBps:cb(raw.complexityBps),stressMemBps:cb(raw.stressMemBps),agreementBps:cb(raw.agreementBps),beliefFlipBps:cb(raw.beliefFlipBps),uStatDriftBps:cb(raw.uStatDriftBps),distinctColors:Math.max(1,ci(raw.distinctColors))};}
+  function computePsycheState(input){
+  var i=normalize(input);
+  var ignorance=i.piBps-i.nBps;
+  var kappa=Math.floor((10000*(i.gammaBps-10000))/i.gammaBps);
+  var dissonance=Math.min(10000,Math.floor((5000*ignorance+3000*kappa+2000*i.beliefFlipBps)/10000));
+  var arousal=Math.min(10000,Math.floor((4000*i.complexityBps+4000*dissonance+2000*i.stressMemBps)/10000));
+  var outcomeConfidence=Math.floor((i.nBps*(10000-kappa))/10000);
+  var actionReadiness=Math.floor((outcomeConfidence*(10000-dissonance))/10000);
+  var deferenceIndex=Math.floor((i.agreementBps*(10000-i.nBps)+10000*i.beliefFlipBps)/20000);
+  var uStatPsyche=i.distinctColors>=2?Math.min(10000,Math.floor((6000*i.uStatDriftBps+4000*dissonance)/10000)):10000;
+  return{appraisalBps:{arousal:arousal,dissonance:dissonance,outcomeConfidence:outcomeConfidence},driftBps:{distinctColors:i.distinctColors,uStatPsyche:uStatPsyche},mediatorsBps:{actionReadiness:actionReadiness,deferenceIndex:deferenceIndex},unit:'bps/10000'};}
+  function trace(input){
+  var i=normalize(input);
+  var ignorance=i.piBps-i.nBps;
+  var kappa=Math.floor((10000*(i.gammaBps-10000))/i.gammaBps);
+  var dissonance=Math.min(10000,Math.floor((5000*ignorance+3000*kappa+2000*i.beliefFlipBps)/10000));
+  var arousal=Math.min(10000,Math.floor((4000*i.complexityBps+4000*dissonance+2000*i.stressMemBps)/10000));
+  var oc=Math.floor((i.nBps*(10000-kappa))/10000);
+  var ar=Math.floor((oc*(10000-dissonance))/10000);
+  var di=Math.floor((i.agreementBps*(10000-i.nBps)+10000*i.beliefFlipBps)/20000);
+  var us=i.distinctColors>=2?Math.min(10000,Math.floor((6000*i.uStatDriftBps+4000*dissonance)/10000)):10000;
+  return['ignorance = piBps - nBps = '+i.piBps+' - '+i.nBps+' = '+ignorance,
+  'kappa = floor(10000 * (gammaBps - 10000) / gammaBps) = floor(10000 * '+(i.gammaBps-10000)+' / '+i.gammaBps+') = '+kappa,
+  'dissonance = min(10000, floor((5000*'+ignorance+' + 3000*'+kappa+' + 2000*'+i.beliefFlipBps+') / 10000)) = '+dissonance,
+  'arousal = min(10000, floor((4000*'+i.complexityBps+' + 4000*'+dissonance+' + 2000*'+i.stressMemBps+') / 10000)) = '+arousal,
+  'outcomeConfidence = floor('+i.nBps+' * '+(10000-kappa)+' / 10000) = '+oc,
+  'actionReadiness = floor('+oc+' * '+(10000-dissonance)+' / 10000) = '+ar,
+  'deferenceIndex = floor(('+i.agreementBps+' * '+(10000-i.nBps)+' + 10000 * '+i.beliefFlipBps+') / 20000) = '+di,
+  'uStatPsyche = '+(i.distinctColors>=2?'min(10000, floor((6000*'+i.uStatDriftBps+' + 4000*'+dissonance+') / 10000))':'saturate(10000), distinctColors < 2')+' = '+us];}
+  var GATES=[
+  {id:'G1',code:'QUARANTINE',label:'HIII color cardinality',note:'distinctColors < 2 breaches the colored directed invariant',test:function(s,i){return i.distinctColors<2;}},
+  {id:'G2',code:'QUARANTINE',label:'psyche drift ceiling',note:'uStatPsyche >= 8000 bps',test:function(s){return s.driftBps.uStatPsyche>=8000;}},
+  {id:'G3',code:'HOLD',label:'epistemic dissonance',note:'dissonance >= 7000 bps',test:function(s){return s.appraisalBps.dissonance>=7000;}},
+  {id:'G4',code:'ESCALATE',label:'deference guard',note:'deferenceIndex >= 6000 bps, sycophancy risk',test:function(s){return s.mediatorsBps.deferenceIndex>=6000;}},
+  {id:'G5',code:'HOLD',label:'action readiness floor',note:'actionReadiness < 2500 bps',test:function(s){return s.mediatorsBps.actionReadiness<2500;}}];
+  function verdict(state,input){
+  var i=normalize(input);
+  for(var k=0;k<GATES.length;k++){if(GATES[k].test(state,i))return{code:GATES[k].code,gate:GATES[k].id,label:GATES[k].label,note:GATES[k].note,tier:'NONE'};}
+  var ar=state.mediatorsBps.actionReadiness;
+  var tier=ar>=7000?'NANO':(ar>=4000?'STANDARD':'FRONTIER');
+  return{code:'ROUTE',gate:'G6',label:'all gates cleared',note:'actionReadiness '+ar+' bps selects '+tier,tier:tier};}
+  return{normalize:normalize,computePsycheState:computePsycheState,trace:trace,verdict:verdict,GATES:GATES,unit:'bps/10000'};
+  })();
+
+  /* ---------- signer identity: the SPIFFE ID carries the key that must sign for it ---------- */
+  const thumbprint = async jwk => sha256Hex(utf8(canon({ crv: jwk.crv, kty: jwk.kty, x: jwk.x, y: jwk.y }))); /* RFC 7638 */
+  const ORIGINS = {"hq":{"origin":"https://ultramassiveml.io","devPort":8801,"preview":"https://claude.ai/artifact/AtUVGAJuBTfB6papVvX8Uc"},"aperx":{"origin":"https://aperx.ultramassiveml.io","devPort":8802,"preview":"https://claude.ai/artifact/AA6R3ekvhRVowCZRpVMXdK"},"are":{"origin":"https://ultramassive.ml","devPort":8803,"preview":"https://claude.ai/artifact/UBB7BwZ1XiCuGMiDiabqtK"}};
+  const SITES = {
+    hq: { origin: ORIGINS.hq.origin, surface: 'ultramassiveml.io', spiffe: 'spiffe://ultramassiveml.io/ns/', label: 'CONTROL' },
+    aperx: { origin: ORIGINS.aperx.origin, surface: 'aperx.ultramassiveml.io', spiffe: 'spiffe://ultramassiveml.io/aperx/', label: 'APERX' },
+    are: { origin: ORIGINS.are.origin, surface: 'ultramassive.ml', spiffe: 'spiffe://ultramassive.ml/are/', label: 'A.R.E.' }
+  };
+  const spiffePrefix = surface => (Object.values(SITES).find(s => s.surface === surface) || {}).spiffe;
+  const SURFACES = new Set(Object.values(SITES).map(s => s.surface));
+  const self = { surface: null, jwk: null, keyId: null };
+  const enrolled = new Map(); /* keyId -> { surface, how } */
+  const pending = new Map();  /* keyId -> { surface, edgeId } : signed correctly, key unknown here */
+  const seen = new Map();     /* edgeId -> payloadHash, to catch two payloads under one id */
+  const listeners = new Set();
+  const changed = () => { for (const f of listeners) { try { f(); } catch (e) { console.error(e); } } };
+
+  async function setSelf(surface, jwk) {
+    const keyId = await thumbprint(jwk);
+    if (self.keyId === keyId) return keyId;
+    self.surface = surface; self.jwk = { kty: jwk.kty, crv: jwk.crv, x: jwk.x, y: jwk.y }; self.keyId = keyId;
+    enrolled.set(keyId, { surface, how: 'this tab' }); changed();
+    return keyId;
+  }
+  /* Signed fields every sealed payload carries. */
+  const identity = (spiffeBase, keyId, pqKeyId) => {
+    if (!spiffeBase.startsWith(spiffePrefix(self.surface))) throw new Error('This site can only sign SPIFFE IDs under ' + spiffePrefix(self.surface));
+    return { spiffeId: spiffeBase + '/i/' + keyId.slice(0, 32), issuer: self.surface, signerKeyId: keyId, pqKeyId };
+  };
+  const hello = () => ({ surface: self.surface, jwk: self.jwk });
+  /* A live site announces its key. The browser proves which address it came from; production still needs SPIRE. */
+  async function learn(msg) {
+    if (!msg || !msg.jwk || !SURFACES.has(msg.surface)) return;
+    const keyId = await thumbprint(msg.jwk);
+    if (enrolled.has(keyId)) return;
+    enrolled.set(keyId, { surface: msg.surface, how: msg.via || 'live tab' }); pending.delete(keyId); changed();
+  }
+  function enrol(keyId) { const p = pending.get(keyId); if (!p) return false; enrolled.set(keyId, { surface: p.surface, how: 'enrolled by you' }); pending.delete(keyId); changed(); return true; }
+  const waitForKey = async (keyId, ms) => { const end = Date.now() + ms; while (!enrolled.has(keyId) && Date.now() < end) await new Promise(r => setTimeout(r, 40)); };
+
+  const OUTER = ['edgeId', 'sourceSurface', 'timestampUtc', 'invariantClass', 'spiffeId', 'conformalBps'];
+  async function verifyEnvelope(e, { waitMs = 0 } = {}) {
+    const checks = { canon: false, outer: false, signer: false, ecdsa: false, wots: false, merkle: false, time: false, unique: false };
+    let computed = '';
+    try {
+      const p = e.payload, text = canon(p), bytes = utf8(text);
+      computed = await sha256Hex(bytes);
+      validateBps(p.conformalBps);
+      checks.canon = computed === e.payloadHash;
+      checks.outer = OUTER.every(k => canon(e[k] === undefined ? null : e[k]) === canon(p[k] === undefined ? null : p[k]));
+      const keyId = await thumbprint(e.ecdsaPubJwk);
+      checks.signer = p.signerKeyId === keyId && String(p.spiffeId).endsWith('/i/' + keyId.slice(0, 32)) &&
+        SURFACES.has(p.issuer) && p.spiffeId.startsWith(spiffePrefix(p.issuer));
+      if (checks.canon) {
+        checks.ecdsa = await verifyBundle(bytes, { mode: e.ecdsaMode, sig: e.ecdsaSig, pubJwk: e.ecdsaPubJwk, authData: e.waAuthData, clientDataJSON: e.waClientDataJSON });
+        checks.wots = !!e.pqSigMeta && p.pqKeyId === e.pqSigMeta.wotsPkRoot && await wotsPQ.verify(e.payloadHash, e.pqSigMeta);
+        checks.merkle = !!e.inclusionProof && await merkle6962.verifyInclusionProof(text, e.inclusionProof.index, e.inclusionProof.size, e.inclusionProof.path, e.merkleRoot);
+      }
+      checks.time = Date.parse(p.timestampUtc) <= Date.now() + 5 * 60e3;
+      checks.unique = !seen.has(p.edgeId) || seen.get(p.edgeId) === e.payloadHash;
+      if (p.psyche) checks.psyche = psycheHolds(p.psyche);
+      const integrity = Object.values(checks).every(Boolean);
+      if (!integrity) return { checks, integrity, enrolled: false, verified: false, computed, keyId };
+      if (waitMs) await waitForKey(keyId, waitMs);
+      const k = enrolled.get(keyId), ok = !!k && k.surface === p.issuer;
+      if (ok) { seen.set(p.edgeId, e.payloadHash); observe(e); }
+      else if (!k) { pending.set(keyId, { surface: p.issuer, edgeId: p.edgeId }); changed(); }
+      return { checks, integrity, enrolled: ok, verified: ok, computed, keyId };
+    } catch (err) {
+      return { checks, integrity: false, enrolled: false, verified: false, computed, error: String(err && err.message || err) };
+    }
+  }
+  const failed = r => Object.entries(r.checks).filter(([, ok]) => !ok).map(([k]) => k).join(', ');
+
+  /* ---------- UM-PSYCHE-1 governor: receivers recompute the verdict, they never trust it ---------- */
+  function psycheHolds(ps) {
+    try {
+      const state = UM_PSYCHE_1.computePsycheState(ps.inputBps), v = UM_PSYCHE_1.verdict(state, ps.inputBps);
+      return canon(UM_PSYCHE_1.normalize(ps.inputBps)) === canon(ps.inputBps) && canon(state) === canon(ps.state) &&
+        v.code === ps.verdict.code && v.gate === ps.verdict.gate && v.tier === ps.verdict.tier;
+    } catch { return false; }
+  }
+  let governor = null;
+  function observe(e) {
+    const p = e.payload;
+    if (!p.psyche || p.psyche.source !== 'governor' || p.issuer !== SITES.hq.surface) return;
+    if (governor && Date.parse(p.timestampUtc) < Date.parse(governor.t)) return;
+    governor = { code: p.psyche.verdict.code, gate: p.psyche.verdict.gate, tier: p.psyche.verdict.tier, edgeId: p.edgeId, t: p.timestampUtc };
+    changed();
+  }
+  const gate = () => ({ hold: !!governor && governor.code !== 'ROUTE', governor });
+
+  /* ---------- one queue per tab: admission, signing and append happen in order ---------- */
+  function mutex() { let tail = Promise.resolve(); return fn => { const run = tail.then(fn, fn); tail = run.catch(() => {}); return run; }; }
+
+  /* ---------- three sites, three web addresses ----------
+     A page trusts messages only from the other two addresses of its own set: the real
+     domains when it runs on one of them, or the local test ports when it runs there. */
+  const devOrigin = k => location.protocol + '//' + location.hostname + ':' + ORIGINS[k].devPort;
+  const mode = Object.values(ORIGINS).some(o => o.origin === location.origin) ? 'live'
+    : /^(localhost|127\.0\.0\.1)$/.test(location.hostname) && Object.keys(ORIGINS).some(k => devOrigin(k) === location.origin) ? 'dev' : 'preview';
+  const originOf = k => mode === 'dev' ? devOrigin(k) : SITES[k].origin;
+  const keyAt = origin => mode === 'preview' ? undefined : Object.keys(SITES).find(k => originOf(k) === origin);
+  const keyOf = url => { try { const o = new URL(url).origin; return Object.keys(SITES).find(k => SITES[k].origin === o || originOf(k) === o); } catch { return undefined; } };
+  const here = keyAt(location.origin);
+  const siteUrl = k => (mode === 'preview' && ORIGINS[k].preview) || originOf(k) + '/';
+  const target = url => { const k = keyOf(url); return k ? siteUrl(k) : location.href.split('#')[0]; };
+  function redirectSiteParam(current) {
+    const want = new URLSearchParams(location.search).get('site');
+    if (want && SITES[want] && want !== current) { location.replace(siteUrl(want) + location.hash); return true; }
+    return false;
+  }
+
+  /* Live connection. Tabs of one site share a BroadcastChannel. Tabs of different sites talk through
+     window.postMessage, which works between a page and the page that opened it. Control passes messages
+     on between AperX and A.R.E., so opening both from Control links all three. No server is involved. */
+  const links = new Map(); /* window -> { key, seen } */
+  let deliver = null, lastHello = null;
+  function sendTo(win, key, data) { try { win.postMessage({ um: 'bus', data }, originOf(key)); } catch (e) { console.warn('site link', e); } }
+  function channel(name) {
+    const bc = 'BroadcastChannel' in window ? new BroadcastChannel(name) : null;
+    const ch = { onmessage: null, postMessage(data) { if (data.jwk) lastHello = data; if (bc) bc.postMessage(data); links.forEach((l, w) => { if (w.closed) links.delete(w); else sendTo(w, l.key, data); }); } };
+    if (bc) bc.onmessage = ev => ch.onmessage && ch.onmessage({ data: { ...ev.data, via: undefined } });
+    deliver = data => ch.onmessage && ch.onmessage({ data });
+    return ch;
+  }
+  if (here) {
+    window.addEventListener('message', ev => {
+      const key = keyAt(ev.origin), m = ev.data;
+      if (!key || key === here || !ev.source || !m || typeof m !== 'object') return;
+      if (m.um === 'hi' || m.um === 'hi-back') {
+        const fresh = !links.has(ev.source); links.set(ev.source, { key });
+        if (m.um === 'hi') ev.source.postMessage({ um: 'hi-back' }, ev.origin);
+        if (lastHello && (fresh || m.um === 'hi')) sendTo(ev.source, key, lastHello);
+        if (fresh) changed();
+        return;
+      }
+      if (m.um !== 'bus' || !links.has(ev.source) || !m.data || typeof m.data !== 'object') return;
+      const own = m.data.surface === SITES[key].surface;
+      if (!own && key !== 'hq') return; /* only Control may speak for another site */
+      if (deliver) deliver({ ...m.data, via: own ? 'address checked' : 'passed on by Control' });
+      if (here === 'hq') links.forEach((l, w) => { if (w !== ev.source && !w.closed) sendTo(w, l.key, m.data); });
+    });
+    if (!window.name) window.name = 'um-' + here;
+    /* Say hello to the page that opened this one, and keep doing so in case it reloads. The hello carries nothing. */
+    const hi = () => { if (window.opener && !window.opener.closed) window.opener.postMessage({ um: 'hi' }, '*'); };
+    hi(); setInterval(hi, 3000);
+  }
+  /* Opens a site, or returns to it if it is already open. With a #um_edge fragment the open tab receives the edge. */
+  function openSite(url, hash = '') {
+    const k = keyOf(url);
+    if (!k || k === here) return window.open((k ? siteUrl(k) : target(url)) + hash, '_blank');
+    if (!hash) for (const [w, l] of links) if (l.key === k && !w.closed) { w.focus(); return w; }
+    return window.open(siteUrl(k) + hash, 'um-' + k);
+  }
+
+  /* ---------- shared ecosystem panel ---------- */
+  function mountPanel(current, peerCount) {
+    document.querySelectorAll('a[href]').forEach(a => { const k = keyOf(a.getAttribute('href')); if (k) a.href = siteUrl(k); });
+    document.addEventListener('click', ev => {
+      const a = ev.target.closest && ev.target.closest('a[href]');
+      if (!a || !here || ev.button || ev.metaKey || ev.ctrlKey || ev.shiftKey) return;
+      const k = keyOf(a.href); if (k && k !== here && openSite(a.href)) ev.preventDefault();
+    });
+    const css = document.createElement('style');
+    css.textContent = '#umx{position:fixed;left:14px;bottom:14px;z-index:90;font:600 10px/1.5 ui-monospace,Menlo,Consolas,monospace;color:#E2E8F0;letter-spacing:.06em}#umx button,#umx a{font:inherit;letter-spacing:inherit;color:inherit;background:#0D111A;border:1px solid rgba(148,163,184,.3);border-radius:7px;padding:7px 11px;cursor:pointer;text-decoration:none;display:inline-block}#umx a.on{border-color:#22D3EE;color:#22D3EE}#umx .t{display:flex;gap:8px;align-items:center}#umx .p{display:none;width:min(340px,calc(100vw - 28px));background:#0D111A;border:1px solid rgba(148,163,184,.3);border-radius:10px;padding:14px;margin-bottom:8px;max-height:60vh;overflow:auto;box-shadow:0 18px 50px rgba(0,0,0,.6)}#umx.open .p{display:block}#umx .n{display:flex;gap:6px;margin-bottom:12px}#umx h5{margin:12px 0 5px;font:inherit;color:#94A3B8}#umx .r{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:3px 0;font-weight:500;letter-spacing:0}#umx .note{color:#94A3B8;font-weight:400;letter-spacing:0;margin:8px 0 0}#umx .ok{color:#10B981}#umx .am{color:#F59E0B}#umx .rd{color:#EF4444}@media print{#umx{display:none}}';
+    document.head.appendChild(css);
+    const box = document.createElement('div'); box.id = 'umx';
+    box.innerHTML = '<div class="p" role="region" aria-label="Ecosystem status"></div><button class="t" type="button" aria-expanded="false"></button>';
+    document.body.appendChild(box);
+    const panel = box.firstChild, btn = box.lastChild;
+    btn.addEventListener('click', () => btn.setAttribute('aria-expanded', String(box.classList.toggle('open'))));
+    panel.addEventListener('click', ev => { const b = ev.target.closest('[data-enrol]'); if (b) enrol(b.dataset.enrol); });
+    function paint() {
+      const g = governor, col = !g ? '' : g.code === 'ROUTE' ? 'ok' : g.code === 'QUARANTINE' ? 'rd' : 'am';
+      const label = '<span>ECOSYSTEM · ' + peerCount() + ' CONNECTED' + '</span><span class="' + col + '">GOVERNOR ' + (g ? esc(g.code) : 'NOT CONNECTED') + '</span>' + (pending.size ? '<span class="am">' + pending.size + ' KEY TO REVIEW</span>' : '');
+      if (btn.innerHTML !== label) btn.innerHTML = label;
+      const row = (id, v, extra) => '<div class="r"><span title="' + esc(id) + '">' + esc(v.surface) + '<br>' + esc(id.slice(0, 20)) + '…</span>' + extra + '</div>';
+      const html = '<div class="n">' + Object.entries(SITES).map(([k, s]) => '<a href="' + esc(target(s.origin)) + '" target="_blank" rel="noopener" class="' + (k === current ? 'on' : '') + '">' + s.label + '</a>').join('') + '</div>' +
+        '<h5>UM-PSYCHE-1 GOVERNOR</h5>' + (g ? '<div class="r"><span class="' + col + '">' + esc(g.code) + ' · ' + esc(g.gate) + '</span><span>' + esc(g.edgeId) + '</span></div><p class="note">' + (g.code === 'ROUTE' ? 'New claims and dispatches are admitted.' : 'New claims in AperX and dispatches in A.R.E. are refused until Control returns ROUTE.') + '</p>' : '<p class="note">Open this site from Control to connect it. No gate applies until then.</p>') +
+        '<h5>ENROLLED KEYS</h5>' + Array.from(enrolled, ([id, v]) => row(id, v, '<span class="ok">' + esc(v.how) + '</span>')).join('') +
+        (pending.size ? '<h5>SIGNED, KEY NOT ENROLLED</h5>' + Array.from(pending, ([id, v]) => row(id, v, '<button type="button" data-enrol="' + esc(id) + '">ENROL</button>')).join('') : '') +
+        '<p class="note">Keys live only in each tab. Open AperX and A.R.E. from Control to link all three. Each site trusts only the other two addresses. No outside authority certifies these keys.</p>';
+      if (panel.dataset.html !== html) { panel.innerHTML = html; panel.dataset.html = html; }
+    }
+    listeners.add(paint); paint(); setInterval(paint, 2000);
+  }
+
+  return {
+    utf8, hex, unhex, cat, sha256, sha256Hex, b64urlEnc, b64urlDec, canon, canonRecord, validateBps, merkle6962, wotsPQ, derToRaw, verifyBundle,
+    PSYCHE: UM_PSYCHE_1, psycheHolds, thumbprint, self, setSelf, identity, hello, learn, enrol, enrolled, pending, verifyEnvelope, failed,
+    gate, observe, onChange: f => listeners.add(f), mutex, SITES, target, channel, openSite, links, mode, redirectSiteParam, mountPanel
+  };
+})();
+</script>
+<script>
 (() => {
 'use strict';
+if (UMLink.redirectSiteParam('are')) return;
 /* ================================================================
    A.R.E. v5.1 // Autotelic Routing Engine & Sovereign Decision Layer
    DOC-ARE-001 · REV 3.1 · PASS 1 core (verbatim) + PASS 2 §05–§07.
@@ -835,149 +1285,13 @@ function validateScalarBps(v) {
 }
 const BPS_SCALAR_KEYS = new Set(['tauBps', 'capBps', 'floorBps', 'uBps']);
 const quantizeBps = frac => clamp(Math.round(Number(frac) * 10000), 0, 10000);
-function canonJcs(value) {
-  const seen = new WeakSet();
-  function norm(x) {
-    if (x === null) return null;
-    const t = typeof x;
-    if (t === 'number') { if (!Number.isFinite(x)) throw new TypeError('UM_CANON_ERR'); return x === 0 ? 0 : x; }
-    if (t === 'string') return x.normalize('NFC');
-    if (t === 'boolean') return x;
-    if (t === 'undefined') return undefined;
-    if (t === 'bigint' || t === 'function' || t === 'symbol') throw new TypeError('UM_CANON_ERR');
-    if (seen.has(x)) throw new TypeError('UM_CANON_ERR');
-    seen.add(x);
-    if (Array.isArray(x)) return x.map(norm);
-    const out = {};
-    for (const k of Object.keys(x)) {
-      const nk = k.normalize('NFC');
-      if (nk === 'payloadHash') continue;
-      const v = norm(x[k]);
-      if (v === undefined) continue;
-      if (nk === 'conformalBps') validateBps(v);
-      if (BPS_SCALAR_KEYS.has(nk)) validateScalarBps(v);
-      if (Object.prototype.hasOwnProperty.call(out, nk)) throw new TypeError('UM_CANON_ERR');
-      out[nk] = v;
-    }
-    return out;
-  }
-  function ser(x) {
-    if (x === null) return 'null';
-    if (Array.isArray(x)) return '[' + x.map(e => ser(e === undefined ? null : e)).join(',') + ']';
-    if (typeof x === 'object') {
-      const keys = Object.keys(x).sort(); /* UTF-16 code-unit order per RFC 8785 */
-      return '{' + keys.map(k => JSON.stringify(k) + ':' + ser(x[k])).join(',') + '}';
-    }
-    return JSON.stringify(x);
-  }
-  const n = norm(value);
-  if (n === undefined) throw new TypeError('UM_CANON_ERR');
-  return ser(n);
-}
+const canonJcs = UMLink.canonRecord; /* strict RFC 8785, shared by all three sites */
 
 /* ---------- PART C · merkle6962 — RFC 6962 domain-separated, NO odd-leaf duplication ---------- */
-const merkle6962 = (() => {
-  const split = n => 2 ** Math.floor(Math.log2(n - 1));
-  const leafHash = async leafStr => sha256Hex(cat(Uint8Array.of(0x00), utf8(leafStr)));
-  const nodeHash = async (lHex, rHex) => sha256Hex(cat(Uint8Array.of(0x01), unhex(lHex), unhex(rHex)));
-  async function build(leaves) {
-    const leafHashes = []; for (const l of leaves) leafHashes.push(await leafHash(l));
-    const memo = new Map();
-    async function range(lo, hi) {
-      const n = hi - lo;
-      if (n === 1) return leafHashes[lo];
-      const key = lo + ':' + hi;
-      if (memo.has(key)) return memo.get(key);
-      const k = split(n);
-      const h = await nodeHash(await range(lo, lo + k), await range(lo + k, hi));
-      memo.set(key, h); return h;
-    }
-    const root = leaves.length ? await range(0, leaves.length) : await sha256Hex(new Uint8Array(0));
-    return { size: leaves.length, leaves: leaves.slice(), leafHashes, root, range };
-  }
-  async function getInclusionProof(tree, index) {
-    if (!Number.isInteger(index) || index < 0 || index >= tree.size) throw new RangeError('UM_MERKLE_INDEX');
-    const path = [];
-    async function rec(m, lo, hi) {
-      const n = hi - lo; if (n === 1) return;
-      const k = split(n);
-      if (m < k) { await rec(m, lo, lo + k); path.push(await tree.range(lo + k, hi)); }
-      else { await rec(m - k, lo + k, hi); path.push(await tree.range(lo, lo + k)); }
-    }
-    await rec(index, 0, tree.size);
-    return { index, size: tree.size, path, root: tree.root };
-  }
-  async function verifyInclusionProof(leafStr, index, size, path, rootHex) {
-    if (!Number.isInteger(size) || size < 1 || !Number.isInteger(index) || index < 0 || index >= size) return false;
-    if (!Array.isArray(path)) return false;
-    const p = path.slice();
-    async function rec(m, n, leafH) {
-      if (n === 1) return leafH;
-      const k = split(n);
-      const sib = p.pop();
-      if (sib === undefined) throw new Error('UM_MERKLE_PATH');
-      if (m < k) return nodeHash(await rec(m, k, leafH), sib);
-      return nodeHash(sib, await rec(m - k, n - k, leafH));
-    }
-    try { const got = await rec(index, size, await leafHash(leafStr)); return p.length === 0 && got === rootHex; }
-    catch { return false; }
-  }
-  return { build, getInclusionProof, verifyInclusionProof, leafHash, split };
-})();
+const merkle6962 = UMLink.merkle6962;
 
 /* ---------- PART D · wotsPQ — genuine WOTS+ (w=16, 67 chains, SHA-256, XOR bitmask chaining) ---------- */
-const wotsPQ = (() => {
-  const W = 16, LEN1 = 64, LEN2 = 3, LEN = 67, MAX = 15;
-  async function makeMasks(seed) {
-    const jobs = [];
-    for (let i = 0; i < LEN; i++) for (let j = 0; j < MAX; j++) jobs.push(sha256(cat(seed, Uint8Array.of(i, j))));
-    const flat = await Promise.all(jobs);
-    const m = []; for (let i = 0; i < LEN; i++) m.push(flat.slice(i * MAX, (i + 1) * MAX));
-    return m;
-  }
-  async function chain(x, masks, i, start, steps) {
-    let cur = x.slice();
-    for (let j = start; j < start + steps; j++) {
-      const z = cur.slice(); const bm = masks[i][j];
-      for (let k = 0; k < 32; k++) z[k] ^= bm[k];
-      cur = await sha256(z);
-    }
-    return cur;
-  }
-  function digits(hashBytes) {
-    const d = []; let sum = 0;
-    for (const b of hashBytes) { const hi = b >> 4, lo = b & 15; d.push(hi, lo); sum += (15 - hi) + (15 - lo); }
-    d.push((sum >> 8) & 15, (sum >> 4) & 15, sum & 15);
-    return d;
-  }
-  async function keygen() {
-    const pubSeed = crypto.getRandomValues(new Uint8Array(32));
-    const sk = []; for (let i = 0; i < LEN; i++) sk.push(crypto.getRandomValues(new Uint8Array(32)));
-    const masks = await makeMasks(pubSeed);
-    const pks = await Promise.all(sk.map((s, i) => chain(s, masks, i, 0, MAX)));
-    const pkRoot = await sha256Hex(cat(Uint8Array.of(0x02), ...pks));
-    return { sk, pubSeed, pkRoot, masks };
-  }
-  async function sign(msgHashHex, kp) {
-    const d = digits(unhex(msgHashHex));
-    const masks = kp.masks || await makeMasks(kp.pubSeed);
-    const sig = await Promise.all(kp.sk.map((s, i) => chain(s, masks, i, 0, d[i])));
-    return { alg: 'WOTS+-SHA256-w16', w: W, chains: LEN, pubSeed: hex(kp.pubSeed), wotsPkRoot: kp.pkRoot, msgHash: msgHashHex, sig: sig.map(hex) };
-  }
-  async function verify(msgHashHex, meta) {
-    try {
-      if (!meta || meta.alg !== 'WOTS+-SHA256-w16' || !Array.isArray(meta.sig) || meta.sig.length !== LEN) return false;
-      if (meta.msgHash !== msgHashHex) return false;
-      const d = digits(unhex(msgHashHex));
-      const masks = await makeMasks(unhex(meta.pubSeed));
-      const cand = await Promise.all(meta.sig.map((s, i) => chain(unhex(s), masks, i, d[i], MAX - d[i])));
-      const root = await sha256Hex(cat(Uint8Array.of(0x02), ...cand));
-      return root === meta.wotsPkRoot;
-    } catch { return false; }
-  }
-  function tamperSig(meta) { const m = JSON.parse(JSON.stringify(meta)); const b = unhex(m.sig[0]); b[0] ^= 0x01; m.sig[0] = hex(b); return m; }
-  return { keygen, sign, verify, tamperSig, params: { w: W, len1: LEN1, len2: LEN2, len: LEN, maxSteps: MAX } };
-})();
+const wotsPQ = UMLink.wotsPQ;
 
 /* ---------- PART E · ecdsaSigner — WebAuthn (CBOR/COSE/DER) + automatic ECDSA P-256 fallback ---------- */
 const ecdsaSigner = (() => {
@@ -1025,6 +1339,7 @@ const ecdsaSigner = (() => {
   async function init() {
     kp = await crypto.subtle.generateKey({ name: 'ECDSA', namedCurve: 'P-256' }, true, ['sign', 'verify']);
     pubJwk = await crypto.subtle.exportKey('jwk', kp.publicKey);
+    await UMLink.setSelf(SURFACE, pubJwk);
   }
   const waAvailable = () => !!(window.PublicKeyCredential && navigator.credentials && navigator.credentials.create);
   async function tryWebAuthn() {
@@ -1073,6 +1388,12 @@ const ecdsaSigner = (() => {
     if (!await crypto.subtle.verify({ name: 'ECDSA', hash: 'SHA-256' }, key, derToRaw(der), signed)) throw new Error('WA_VERIFY');
     return { mode: 'WEBAUTHN', sig: hex(der), pubJwk: waJwk, authData: hex(ad), clientDataJSON: cdStr };
   }
+  /* Settle which key will sign, and announce it, before the payload that names it is built. */
+  async function prepare(interactive = false) {
+    if (pref === 'AUTO' && interactive && !waTried) { waTried = true; await tryWebAuthn(); }
+    if (pref === 'WEBAUTHN' && mode !== 'WEBAUTHN') await tryWebAuthn();
+    return UMLink.setSelf(SURFACE, mode === 'WEBAUTHN' && waCredId ? waJwk : pubJwk);
+  }
   async function sign(bytes, interactive = false) {
     if (pref === 'AUTO' && interactive && !waTried) { waTried = true; await tryWebAuthn(); }
     if (pref === 'WEBAUTHN' && mode !== 'WEBAUTHN') await tryWebAuthn();
@@ -1083,23 +1404,9 @@ const ecdsaSigner = (() => {
     const sig = new Uint8Array(await crypto.subtle.sign({ name: 'ECDSA', hash: 'SHA-256' }, kp.privateKey, bytes));
     return { mode: 'ECDSA_P256', sig: hex(sig), pubJwk };
   }
-  async function verifyBundle(bytes, b) {
-    try {
-      if (!b || !b.sig || !b.pubJwk) return false;
-      const key = await crypto.subtle.importKey('jwk', b.pubJwk, { name: 'ECDSA', namedCurve: 'P-256' }, false, ['verify']);
-      if (b.mode === 'WEBAUTHN') {
-        if (!b.authData || !b.clientDataJSON) return false;
-        const digest = await sha256(bytes);
-        const cdObj = JSON.parse(b.clientDataJSON);
-        if (cdObj.type !== 'webauthn.get' || cdObj.challenge !== b64urlEnc(digest)) return false;
-        const signed = cat(unhex(b.authData), await sha256(utf8(b.clientDataJSON)));
-        return await crypto.subtle.verify({ name: 'ECDSA', hash: 'SHA-256' }, key, derToRaw(unhex(b.sig)), signed);
-      }
-      return await crypto.subtle.verify({ name: 'ECDSA', hash: 'SHA-256' }, key, unhex(b.sig), bytes);
-    } catch { return false; }
-  }
+  const verifyBundle = UMLink.verifyBundle;
   return {
-    init, sign, verifyBundle, tryWebAuthn, waAvailable,
+    init, prepare, sign, verifyBundle, tryWebAuthn, waAvailable,
     setPref: p => { pref = p; if (p === 'ECDSA_P256') { mode = 'ECDSA_P256'; note = 'ECDSA P-256 forced (crypto.subtle)'; } if (p === 'AUTO') waTried = false; },
     get mode() { return mode; }, get note() { return note; }, get pubJwk() { return pubJwk; }
   };
@@ -1292,25 +1599,32 @@ const ledgerState = (() => {
     return { ROUTED, BLOCKED, QUARANTINED, NANO_LOCAL };
   }
   const getEdge = id => S.edges.find(e => e.edgeId === id);
-  async function seal(opts) {
+  const queue = UMLink.mutex();
+  const seal = opts => queue(() => sealNow(opts));
+  async function sealNow(opts) {
     const t0 = performance.now();
     S.seq++;
     const edgeId = 'ARE-' + String(S.seq).padStart(4, '0') + '-' + hex(crypto.getRandomValues(new Uint8Array(2))).toUpperCase();
     const ts = opts.backdateH ? new Date(Date.now() - opts.backdateH * 3600e3).toISOString() : new Date().toISOString();
     const bps = [clamp(Math.round(Number(opts.bps?.[0] ?? 0)), 0, 10000), clamp(Math.round(Number(opts.bps?.[1] ?? 10000)), 0, 10000)];
     if (bps[0] > bps[1]) bps[0] = bps[1];
-    const payload = {
+    let payload = {
       edgeId, kind: opts.kind, sourceSurface: SURFACE, timestampUtc: ts.replace(/\.\d{3}Z$/, 'Z'),
-      invariantClass: opts.invariantClass || 'HII', spiffeId: SPIFFE, conformalBps: bps
+      invariantClass: opts.invariantClass || 'HII', conformalBps: bps
     };
     for (const k of ['tauBps', 'floorBps', 'capBps', 'uBps']) if (opts[k] !== undefined) payload[k] = clamp(Math.round(Number(opts[k])), 0, 10000);
     for (const k of ['tier', 'gatewayId', 'jurisdiction', 'costUsdPer1K', 'promptSha256', 'flags', 'nanoLocal', 'mode', 'gammaMilli', 'reason', 'attempted', 'modality', 'waveId', 'target', 'verdict', 'tag', 'tokensEst'])
       if (opts[k] !== undefined) payload[k] = opts[k];
-    const canon = canonJcs(payload);
-    const bytes = utf8(canon);
-    const payloadHash = await sha256Hex(bytes);
-    const ecdsa = await ecdsaSigner.sign(bytes, !!opts.interactive);
-    const kp = await wotsPQ.keygen();
+    const base = payload, kp = await wotsPQ.keygen();
+    let canon, bytes, payloadHash, ecdsa;
+    for (let attempt = 0; ; attempt++) { /* the payload must name the key that really signed, even after a WebAuthn fallback */
+      const keyId = await ecdsaSigner.prepare(!!opts.interactive);
+      payload = { ...base, ...UMLink.identity(SPIFFE, keyId, kp.pkRoot) };
+      canon = canonJcs(payload); bytes = utf8(canon); payloadHash = await sha256Hex(bytes);
+      ecdsa = await ecdsaSigner.sign(bytes, !!opts.interactive);
+      if (await UMLink.thumbprint(ecdsa.pubJwk) === keyId) break;
+      if (attempt) throw new Error('SIGNER_KEY_CHANGED');
+    }
     const pq = await wotsPQ.sign(payloadHash, kp); /* one-time key burned */
     const merkleIndex = S.leaves.length;
     S.leaves.push(canon);
@@ -1363,31 +1677,24 @@ const handoffBus = (() => {
     return e;
   }
   function emit(type, edge) {
+    if (bc) bc.postMessage({ v: 3, bus: NAME, type: 'PONG', from: instanceId, ...UMLink.hello() });
     const msg = { v: 3, bus: NAME, type, from: instanceId, surface: SURFACE, sentUtc: nowUtc(), edge: edge ? busEdge(edge) : undefined };
     if (bc) { try { bc.postMessage(msg); } catch (e) { console.warn('bus emit', e); } }
   }
-  async function verifyIncoming(e) {
-    const checks = {};
-    let canon = '', bytes = new Uint8Array(0);
-    try { canon = canonJcs(e.payload); bytes = utf8(canon); checks.canon = (await sha256Hex(bytes)) === e.payloadHash; }
-    catch { checks.canon = false; }
-    try { validateBps(e.conformalBps); checks.bps = true; } catch { checks.bps = false; }
-    checks.ecdsa = checks.canon ? await ecdsaSigner.verifyBundle(bytes, { mode: e.ecdsaMode, sig: e.ecdsaSig, pubJwk: e.ecdsaPubJwk, authData: e.waAuthData, clientDataJSON: e.waClientDataJSON }) : false;
-    checks.wots = await wotsPQ.verify(e.payloadHash, e.pqSigMeta);
-    checks.merkle = (checks.canon && e.inclusionProof) ? await merkle6962.verifyInclusionProof(canon, e.inclusionProof.index, e.inclusionProof.size, e.inclusionProof.path, e.merkleRoot) : false;
-    return { checks, verified: Object.values(checks).every(Boolean) };
-  }
+  const verifyIncoming = UMLink.verifyEnvelope;
   async function handle(msg, via) {
     if (!msg || msg.bus !== NAME || msg.from === instanceId) return;
+    await UMLink.learn(msg);
     if (msg.surface) peers.set(msg.from, { surface: msg.surface, seen: Date.now() });
-    if (msg.type === 'PING') { if (bc) bc.postMessage({ v: 3, bus: NAME, type: 'PONG', from: instanceId, surface: SURFACE }); updateBadge(); return; }
+    if (msg.type === 'PING') { if (bc) bc.postMessage({ v: 3, bus: NAME, type: 'PONG', from: instanceId, ...UMLink.hello() }); updateBadge(); return; }
     if (msg.type === 'PONG') { updateBadge(); return; }
     if ((msg.type === 'EDGE_COMMIT' || msg.type === 'EDGE_SLASH' || msg.type === 'HANDOFF') && msg.edge) {
-      const { checks, verified } = await verifyIncoming(msg.edge);
-      rx.push({ edge: msg.edge, checks, verified, via, t: nowUtc() });
+      if (rx.some(r => r.verified && r.edge.edgeId === msg.edge.edgeId && r.edge.payloadHash === msg.edge.payloadHash)) return;
+      const { checks, verified, integrity } = await verifyIncoming(msg.edge, { waitMs: 2000 });
+      rx.push({ edge: msg.edge, checks, verified, integrity, via, t: nowUtc() });
       LIVE.busRx = rx.filter(r => r.verified).length;
-      ledgerState.notify('foreign', { edge: msg.edge, checks, verified, via });
-      if (bc) bc.postMessage({ v: 3, bus: NAME, type: 'EDGE_RX_ACK', from: instanceId, surface: SURFACE, edgeId: msg.edge.edgeId, verdict: verified ? 'VERIFIED' : 'REJECTED' });
+      ledgerState.notify('foreign', { edge: msg.edge, checks, verified, integrity, via });
+      if (bc) bc.postMessage({ v: 3, bus: NAME, type: 'EDGE_RX_ACK', from: instanceId, surface: SURFACE, edgeId: msg.edge.edgeId, verdict: verified ? 'VERIFIED' : integrity ? 'KEY_NOT_ENROLLED' : 'REJECTED' });
       updateBadge();
     }
   }
@@ -1405,21 +1712,42 @@ const handoffBus = (() => {
   }
   function updateBadge() {
     const live = Array.from(peers.values()).filter(p => Date.now() - p.seen < 15000).length;
-    $('busBadge').textContent = bc ? ('BUS LIVE · BC' + (live ? ' · ' + live : '')) : 'BUS LIVE · HASH';
+    $('busBadge').textContent = 'BUS LIVE' + (live ? ' · ' + live + ' CONNECTED' : '');
   }
   function init() {
-    if ('BroadcastChannel' in window) {
-      bc = new BroadcastChannel(NAME);
-      bc.onmessage = ev => handle(ev.data, 'bc');
-      setInterval(() => { if (bc) bc.postMessage({ v: 3, bus: NAME, type: 'PING', from: instanceId, surface: SURFACE }); updateBadge(); }, 5000);
-      bc.postMessage({ v: 3, bus: NAME, type: 'PING', from: instanceId, surface: SURFACE });
+    {
+      bc = UMLink.channel(NAME);
+      bc.onmessage = ev => handle(ev.data, 'live link');
+      setInterval(() => { if (bc) bc.postMessage({ v: 3, bus: NAME, type: 'PING', from: instanceId, ...UMLink.hello() }); updateBadge(); }, 5000);
+      bc.postMessage({ v: 3, bus: NAME, type: 'PING', from: instanceId, ...UMLink.hello() });
     }
     window.addEventListener('hashchange', parseHash);
     parseHash();
     updateBadge();
   }
-  return { init, emit, makeHandoffUrl, verifyIncoming, peers, rx, get bc() { return bc; }, NAME };
+  const live = () => Array.from(peers.values()).filter(p => Date.now() - p.seen < 15000).length;
+  return { init, emit, live, busEdge, makeHandoffUrl, verifyIncoming, peers, rx, get bc() { return bc; }, NAME };
 })();
+
+/* Shared by the self-test: an attacker with their own valid keys, and two simpler edits. */
+async function forgeryCheck(edge) {
+  const env = () => JSON.parse(JSON.stringify(handoffBus.busEdge(edge)));
+  if (!(await UMLink.verifyEnvelope(env())).verified) throw new Error('honest edge refused');
+  const kp = await crypto.subtle.generateKey({ name: 'ECDSA', namedCurve: 'P-256' }, true, ['sign', 'verify']);
+  const f = env(); f.payload.conformalBps = [9999, 10000]; f.conformalBps = [9999, 10000];
+  const w = await wotsPQ.keygen(); f.payload.pqKeyId = w.pkRoot;
+  const text = canonJcs(f.payload), tree = await merkle6962.build([text]);
+  f.payloadHash = await sha256Hex(utf8(text)); f.pqSigMeta = await wotsPQ.sign(f.payloadHash, w); f.wotsPkRoot = w.pkRoot;
+  f.ecdsaMode = 'ECDSA_P256'; f.ecdsaPubJwk = await crypto.subtle.exportKey('jwk', kp.publicKey);
+  f.ecdsaSig = hex(new Uint8Array(await crypto.subtle.sign({ name: 'ECDSA', hash: 'SHA-256' }, kp.privateKey, utf8(text))));
+  f.merkleRoot = tree.root; f.inclusionProof = await merkle6962.getInclusionProof(tree, 0);
+  const r1 = await UMLink.verifyEnvelope(f);
+  if (r1.integrity || r1.checks.signer || !r1.checks.ecdsa) throw new Error('forged signer accepted');
+  const s = env(); delete s.ecdsaSig; if ((await UMLink.verifyEnvelope(s)).integrity) throw new Error('missing ECDSA accepted');
+  const q = env(); delete q.pqSigMeta; if ((await UMLink.verifyEnvelope(q)).integrity) throw new Error('missing WOTS+ accepted');
+  const o = env(); o.sourceSurface = 'elsewhere'; if ((await UMLink.verifyEnvelope(o)).integrity) throw new Error('altered envelope accepted');
+  return 'valid signatures from the wrong key → refused ✓ · either signature missing → refused ✓ · altered outer field → refused ✓';
+}
 
 /* ---------- PART L · benchmark methodology registry + egress watchdog ---------- */
 const BENCH = [
@@ -1959,7 +2287,7 @@ const policyCompiler = (() => {
       '', 'FORMAL INVARIANTS',
       'I1 t* = argmin { cost(t) : cap(t) >= floor }, floor = max(N,tau) | max(Pi,tau)',
       'I2 Omega_geo in {0, INF}: gateway lockout, source lock, ITAR->US-VA, TEE filter',
-      'I3 UM-CANON-1: RFC 8785 JCS, NFC, -0->0, bps integers, UM_CANON_ERR on NaN/Inf',
+      'I3 UM-CANON-1: strict RFC 8785 JCS, -0->0, bps integers, UM_CANON_ERR on NaN/Inf',
       'I4 UM-CAL-2: coverage >= 1 - alpha - delta, monotone Gamma widening',
       'I5 RFC 6962: 0x00 leaf / 0x01 node, k = 2^floor(log2(n-1)), no odd duplication',
       'I6 Hybrid seal: ECDSA P-256 + WOTS+ (w=16, 67 chains) per decision edge',
@@ -2197,7 +2525,7 @@ async function doDispatch() {
     const text = $('promptText').value || '';
     const promptSha256 = await sha256Hex(utf8(text));
     const exportControl = currentExportControl();
-    const res = routerEngine.route({ N: cal.N, Pi: cal.Pi, tauBps: calibration.state.tauBps, robust: calibration.state.robust, exportControl });
+    const res = UMLink.gate().hold ? { ok: false, code: 'PSYCHE_GOVERNANCE_HOLD' } : routerEngine.route({ N: cal.N, Pi: cal.Pi, tauBps: calibration.state.tauBps, robust: calibration.state.robust, exportControl });
     if (!res.ok) {
       const sealed = await ledgerState.seal({
         kind: 'BLOCKED', invariantClass: 'HII', reason: res.code,
@@ -2206,7 +2534,7 @@ async function doDispatch() {
         promptSha256, flags: lastNano ? lastNano.flags : [], nanoLocal: !!lastNano, interactive: true
       });
       handoffBus.emit('EDGE_COMMIT', sealed.edge);
-      fig0.breachRipple('EU-DE-1');
+      if (res.code !== 'PSYCHE_GOVERNANCE_HOLD') fig0.breachRipple('EU-DE-1');
       toast(res.code + ' · dispatch halted cleanly · signed rejection ' + sealed.edge.edgeId, 'bad');
       $('sealLatency').textContent = 'last seal ' + sealed.edge.edgeId + ': ' + fmtMs(sealed.edge.latencyMs) + ' · BLOCKED (' + res.code + ')';
     } else {
@@ -2261,7 +2589,7 @@ async function exportJsonLd() {
     '@type': 'are:RoutingAuditSnapshot', doc: 'DOC-ARE-001 · REV 3.1', version: 'A.R.E. v5.1', generatedUtc: nowUtc(),
     merkleRoot: S.tree ? S.tree.root : null, treeSize: S.tree ? S.tree.size : 0, counts: ledgerState.counts(),
     calibration: { ...calibration.state }, sovereignty: { sourceJur: routerEngine.state.sourceJur, lockSource: routerEngine.state.lockSource, requireTEE: routerEngine.state.requireTEE, lockedGateways: routerEngine.GATEWAYS.filter(g => routerEngine.state.omega[g.id] === Infinity).map(g => g.id) },
-    verificationNote: 'selfHash = SHA-256(UM-CANON-1(document with selfHash removed)). UM-CANON-1 strips payloadHash fields and undefined before hashing.',
+    verificationNote: 'selfHash = SHA-256(UM-CANON-1(document with selfHash removed)). Every nested field is hashed, including nested payloadHash values; only undefined members are skipped.',
     '@graph': edges, selfHash: undefined
   };
   doc.selfHash = await sha256Hex(utf8(canonJcs(doc)));
@@ -2273,7 +2601,7 @@ function onLedger(type, data) {
   if (type === 'seal') { updateStream(); }
   if (type === 'foreign') {
     fig0.spotlight(data.edge);
-    toast('BUS RX ' + data.edge.edgeId + ' from ' + (data.edge.sourceSurface || 'peer') + ' via ' + data.via + ' · ' + (data.verified ? 'VERIFIED ✓ (canon+ecdsa+wots+merkle)' : 'REJECTED ✕ ' + JSON.stringify(data.checks)), data.verified ? 'vi' : 'bad');
+    toast('BUS RX ' + data.edge.edgeId + ' from ' + (data.edge.sourceSurface || 'peer') + ' via ' + data.via + ' · ' + (data.verified ? 'VERIFIED ✓ (canon+ecdsa+wots+merkle)' : data.integrity ? 'SIGNED, KEY NOT ENROLLED · review it in the ECOSYSTEM panel' : 'REJECTED ✕ failed: ' + UMLink.failed(data)), data.verified ? 'vi' : data.integrity ? 'warn' : 'bad');
     updateStream();
   }
   updateCounters();
@@ -2287,8 +2615,8 @@ function egressPopover() {
 }
 function busPopover() {
   const peers = Array.from(handoffBus.peers.entries()).map(([id, p]) => `<div class="prow"><b class="ok">PEER</b> ${esc(id)} · ${esc(p.surface)} · seen ${Math.round((Date.now() - p.seen) / 1000)}s ago</div>`).join('');
-  const rx = handoffBus.rx.slice(-8).reverse().map(r => `<div class="prow"><b class="${r.verified ? 'ok' : 'bad'}">${r.verified ? 'VERIFIED' : 'REJECTED'}</b> ${esc(r.edge.edgeId)} · ${esc(r.edge.sourceSurface || '')} via ${esc(r.via)} · ${esc(JSON.stringify(r.checks))}</div>`).join('');
-  showPopover('<h4>um-ecosystem-bus-v3 · ' + (handoffBus.bc ? 'BroadcastChannel LIVE' : 'hash-handoff fallback') + '</h4><div class="prow">Edges from ultramassiveml.io and aperx.ultramassiveml.io are auto-verified (UM-CANON-1 SHA-256 + ECDSA + WOTS+ + Merkle) and spotlighted in FIG. 0. Open a second tab to watch the bus live.</div>' + (peers || '<div class="prow">no peers yet</div>') + (rx || '<div class="prow">no foreign edges received yet</div>'));
+  const rx = handoffBus.rx.slice(-8).reverse().map(r => `<div class="prow"><b class="${r.verified ? 'ok' : 'bad'}">${r.verified ? 'VERIFIED' : r.integrity ? 'KEY NOT ENROLLED' : 'REJECTED'}</b> ${esc(r.edge.edgeId)} · ${esc(r.edge.sourceSurface || '')} via ${esc(r.via)} · ${esc(JSON.stringify(r.checks))}</div>`).join('');
+  showPopover('<h4>um-ecosystem-bus-v3 · ' + handoffBus.live() + ' connected' + '</h4><div class="prow">Edges from ultramassiveml.io and aperx.ultramassiveml.io are auto-verified (UM-CANON-1 SHA-256 + ECDSA + WOTS+ + Merkle) and spotlighted in FIG. 0. Open the three sites from Control to watch the bus live.</div>' + (peers || '<div class="prow">no peers yet</div>') + (rx || '<div class="prow">no foreign edges received yet</div>'));
 }
 /* ---- ⌘K quick actions ---- */
 const CMDK = [
@@ -2404,7 +2732,7 @@ const vault = (() => {
   async function aesKey() { return crypto.subtle.importKey('raw', key, 'AES-GCM', false, ['encrypt', 'decrypt']); }
   function idbOpen() { return new Promise((res, rej) => { const r = indexedDB.open('are-vault', 1); r.onupgradeneeded = () => r.result.createObjectStore('kv'); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); }); }
   async function idbSet(k, v) { const db = await idbOpen(); return new Promise((res, rej) => { const tx = db.transaction('kv', 'readwrite'); tx.objectStore('kv').put(v, k); tx.oncomplete = () => { db.close(); res(); }; tx.onerror = () => rej(tx.error); }); }
-  async function idbGet(k) { const db = await idbOpen(); return new Promise((res, rej) => { const tx = db.transaction('kv', 'readonly'); const q = tx.objectStore('kv').get(k); q.onsuccess = () => { db.close(); res(q.result || null); }; q.onerror = () => rej(q.error); }); }
+  async function idbGet(k) { /* looking must not create the database */ if (indexedDB.databases && !(await indexedDB.databases()).some(d => d.name === 'are-vault')) return null; const db = await idbOpen(); return new Promise((res, rej) => { const tx = db.transaction('kv', 'readonly'); const q = tx.objectStore('kv').get(k); q.onsuccess = () => { db.close(); res(q.result || null); }; q.onerror = () => rej(q.error); }); }
   async function idbDel(k) { const db = await idbOpen(); return new Promise((res, rej) => { const tx = db.transaction('kv', 'readwrite'); tx.objectStore('kv').delete(k); tx.oncomplete = () => { db.close(); res(); }; tx.onerror = () => rej(tx.error); }); }
   async function opfsDir() { return navigator.storage && navigator.storage.getDirectory ? await navigator.storage.getDirectory() : null; }
   function snapshot() {
@@ -2959,7 +3287,7 @@ const streamExplorer = (() => {
     for (const e of ledgerState.S.edges) {
       out.push({ id: e.edgeId, cat: catOf(e), t: e.timestampUtc, label: e.kind + ' · ' + e.status, text: [e.payload.tier, e.payload.gatewayId, e.payload.reason, e.payload.verdict, e.payload.tag].filter(Boolean).join(' '), hash: e.payloadHash, local: e });
     }
-    for (const r of handoffBus.rx) out.push({ id: 'RX:' + r.edge.edgeId + ':' + r.t, cat: r.verified ? 'RECEIVED BUS' : 'BREACHED', t: r.t, label: 'BUS ' + r.via + (r.verified ? ' · VERIFIED' : ' · REJECTED'), text: (r.edge.payload && (r.edge.payload.tier || r.edge.payload.reason)) || r.edge.sourceSurface || '', hash: r.edge.payloadHash, foreign: r.edge, checks: r.checks });
+    for (const r of handoffBus.rx) out.push({ id: 'RX:' + r.edge.edgeId + ':' + r.t, cat: r.verified || r.integrity ? 'RECEIVED BUS' : 'BREACHED', t: r.t, label: 'BUS ' + r.via + (r.verified ? ' · VERIFIED' : r.integrity ? ' · KEY NOT ENROLLED' : ' · REJECTED'), text: (r.edge.payload && (r.edge.payload.tier || r.edge.payload.reason)) || r.edge.sourceSurface || '', hash: r.edge.payloadHash, foreign: r.edge, checks: r.checks });
     for (const b of breaches) out.push({ id: 'BR:' + b.t + ':' + b.edge.edgeId, cat: 'BREACHED', t: b.t, label: 'IMPORT BREACH', text: (b.edge.payload && b.edge.payload.reason) || '', hash: b.edge.payloadHash, foreign: b.edge, checks: b.checks, breach: b });
     return out.reverse();
   }
@@ -3049,10 +3377,14 @@ const streamExplorer = (() => {
     return JSON.parse(td.decode(b64urlDec(s)));
   }
   async function verifyImport(edge, via) {
-    const { checks, verified } = await handoffBus.verifyIncoming(edge);
+    const { checks, verified, integrity } = await handoffBus.verifyIncoming(edge, { waitMs: 2000 });
     const out = $('handoffResult');
-    if (verified) {
-      handoffBus.rx.push({ edge, checks, verified, via, t: nowUtc() });
+    if (integrity && !verified) {
+      out.className = 'verdict warn';
+      out.textContent = 'SIGNED, KEY NOT ENROLLED · ' + edge.edgeId + ' passes every integrity check, but this tab has not enrolled the key that signed it. Review it in the ECOSYSTEM panel, then import again.';
+      toast('Key not enrolled · edge held for review', 'warn');
+    } else if (verified) {
+      handoffBus.rx.push({ edge, checks, verified, integrity, via, t: nowUtc() });
       LIVE.busRx = handoffBus.rx.filter(r => r.verified).length;
       ledgerState.notify('foreign', { edge, checks, verified, via });
       out.className = 'verdict ok';
@@ -3107,7 +3439,7 @@ const streamExplorer = (() => {
       const sel = $('handoffOrigin').value;
       const origin = sel === 'preview' ? previewOrigin : sel;
       const hashPart = handoffBus.makeHandoffUrl(e).split('#')[1];
-      copyText(origin + '/#' + hashPart, 'Production #um_edge URL');
+      copyText((sel === 'preview' ? location.href.split('#')[0] : UMLink.target(origin)) + '#' + hashPart, 'Production #um_edge URL');
     });
     refreshHandoffSelect();
     render();
@@ -3198,7 +3530,7 @@ const LEGAL = {
     'EEOC / AIR: the anytime-valid (1−β) adverse-impact-ratio circuit breaker implements a 1.00× parity target with a REVIEW HOLD below 0.80 (the EEOC four-fifths reference). It is a statistical guard for HR-OS workloads, not a legal determination of disparate impact. Consult counsel for Title VII / UGESP obligations.',
     'Regulatory classifications are informational and subject to final legal counsel review.'] },
   ip: { title: 'Intellectual Property & Trademark Notice', body: [
-    'UltraMassive, A.R.E., AperX, APX-HL, Simon Global and J.U.L.E.S. HR-OS™ are trademarks or service marks of UltraMassive Advanced Scientific Research Corp and its divisions. All rights reserved.',
+    'UltraMassive, A.R.E., AperX, APX-HL are trademarks or service marks of UltraMassive Advanced Scientific Research Corp and its divisions. Simon Global and J.U.L.E.S. HR-OS belong to their owner and are named here as placeholders. All rights reserved.',
     'The DOC-ARE-001 specification, UM-CANON-1, UM-CAL-2, UM-AIR-1, GSP, UM-NDA-2WAY-2026 and associated documentation are protected intellectual property. Referencing the specification for interoperability is permitted; misrepresenting endorsement or compatibility is not.',
     'No license to any patent, trademark or trade secret is granted by access to this sandbox. Third-party marks remain the property of their owners.',
     '© 2026 UltraMassive Advanced Scientific Research Corp · Autosymbotic Division · Detroit, MI.'] },
@@ -3378,7 +3710,7 @@ const nda = (() => {
   return { init, open, setEndpoint: v => { NDA_DISPATCH_ENDPOINT = v; } };
 })();
 
-/* ---------- PART Z · state-isolated 10-check self-test suite ---------- */
+/* ---------- PART Z · state-isolated 12-check self-test suite ---------- */
 const selfTest = (() => {
   let running = false;
   function snapshotState() {
@@ -3477,6 +3809,14 @@ const selfTest = (() => {
       const gs = routerEngine.compliantFor('FRONTIER', {});
       if (!gs.length || gs.some(g => !g.tee)) throw new Error('non-TEE enclave passed TEE filter');
       return 'Ωgeo=∞ never selected (3 floors) ✓ · ITAR→EU-DE = INF ✓ · TEE filter strict (' + gs.length + ' enclaves) ✓ (state restored)';
+    }) },
+    { name: 'Signer binding · forged signer, stripped signature and altered envelope are all refused', fn: async () => forgeryCheck(ledgerState.S.edges[0]) },
+    { name: 'Append order · parallel seals keep one leaf each and every proof verifies', fn: async () => isolated(async () => {
+      const S = ledgerState.S, n0 = S.leaves.length;
+      const rs = await Promise.all([1, 2, 3, 4].map(n => ledgerState.seal({ kind: 'AUDIT', reason: 'SELF-TEST ' + n, tag: 'SELF-TEST' })));
+      if (S.leaves.length !== n0 + 4 || new Set(rs.map(r => r.edge.merkleIndex)).size !== 4) throw new Error('leaf index collision');
+      for (const r of rs) if (!(await UMLink.verifyEnvelope(handoffBus.busEdge(r.edge))).verified) throw new Error('proof failed for ' + r.edge.edgeId);
+      return '4 parallel seals → 4 distinct leaves, 4 envelopes verified ✓ (state restored)';
     }) },
     { name: 'NANO Classifier · zero-egress deterministic; valid bps/tier; real ms timing', fn: async () => {
       const sample = 'Analyze the ITAR defense article export plan; contact jane@acme.com';
@@ -3600,7 +3940,7 @@ function pass2Init() {
     { label: 'FIG.0 DPR → Balanced 1.5×', hint: 'canvas', run: () => document.querySelector('.dprBtn[data-dpr="1.5"]').click() },
     { label: 'FIG.0 DPR → Ultra 2×', hint: 'canvas', run: () => document.querySelector('.dprBtn[data-dpr="2"]').click() },
     { label: 'Compile OPA/Rego now', hint: '§03', run: () => { location.hash = '#policy-as-code'; policyCompiler.compile(); toast('Rego recompiled · hash ' + policyCompiler.current.hash.slice(0, 16) + '…', 'ok'); } },
-    { label: 'Run 10-Check Self-Test (state-isolated)', hint: '§07', run: () => { location.hash = '#audit-nda'; selfTest.run(); } },
+    { label: 'Run 12-Check Self-Test (state-isolated)', hint: '§07', run: () => { location.hash = '#audit-nda'; selfTest.run(); } },
     { label: 'Run 512-leaf Merkle benchmark', hint: 'WebGPU/CPU', run: () => { location.hash = '#merkle-bus'; merkleBench.run(); } },
     { label: 'Open Policy Notices', hint: 'legal', run: () => openLegal('privacy') },
     { label: 'Execute UM-NDA-2WAY-2026', hint: '§07', run: () => nda.open() },
@@ -3637,6 +3977,7 @@ function fatal(msg) {
     await ledgerState.bootGenesis((i, n) => { $('liveChip').textContent = 'A.R.E. v5.1 SYNCING ' + i + '/' + n; });
     handoffBus.init();
     pass2Init();
+    UMLink.mountPanel('are', handoffBus.live);
     runNano(); syncControls(); refreshAll();
     updateCounters(); updateStream();
     $('liveChip').textContent = 'A.R.E. v5.1 LIVE'; $('liveChip').className = 'chip live';
