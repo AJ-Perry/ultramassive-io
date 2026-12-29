@@ -1,0 +1,330 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ultramassive.ml/schemas/rogue-agent-policy.schema.json",
+  "title": "UltraMassive Rogue Agent Containment Policy (UM-RAC-1)",
+  "description": "Allowed and denied agent actions, human approval (HITL) thresholds, tripwires, UM-PSYCHE-1 drift invariants, WSP entries and the AperX log payload. Evaluation is fail closed: anything not allowed by a rule is denied. Specification: docs/rogue-agent-containment-spec.md.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "policy_id", "issuer", "effective_at", "default_decision", "capabilities", "denied_actions", "hitl", "tripwires", "drift_invariants", "aperx"],
+  "properties": {
+    "schema_version": { "const": "UM-RAC-1.0" },
+    "policy_id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9.-]{2,63}$" },
+    "issuer": { "type": "string", "description": "SPIFFE ID of the policy authority.", "pattern": "^spiffe://[a-z0-9.-]+/" },
+    "effective_at": { "type": "string", "format": "date-time" },
+    "expires_at": { "type": "string", "format": "date-time" },
+    "status_note": { "type": "string", "description": "Free text on what is in page, prototype or roadmap for this policy." },
+    "default_decision": { "const": "deny", "description": "Invariant I1. No other value is valid." },
+    "capabilities": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/capability" }
+    },
+    "denied_actions": {
+      "type": "array",
+      "description": "Action classes that no capability may allow.",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "$ref": "#/$defs/deniedClass" }
+    },
+    "hitl": { "$ref": "#/$defs/hitl" },
+    "tripwires": { "$ref": "#/$defs/tripwires" },
+    "drift_invariants": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/driftInvariant" }
+    },
+    "weight_space_controls": {
+      "type": "array",
+      "description": "Surgical Weight-Space Programming (WSP) entries. Roadmap in revision 1.0.",
+      "items": { "$ref": "#/$defs/wspControl" }
+    },
+    "aperx": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["ledger", "required_events", "signature_algs", "hash_alg", "checkpoint_interval_entries"],
+      "properties": {
+        "ledger": { "type": "string", "description": "Ledger name or host, for example aperx.ultramassiveml.io." },
+        "required_events": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/eventType" }
+        },
+        "signature_algs": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/signatureAlg" }
+        },
+        "hash_alg": { "enum": ["sha256", "sha384", "sha3-256"] },
+        "checkpoint_interval_entries": { "type": "integer", "minimum": 1, "maximum": 100000 }
+      }
+    }
+  },
+  "$defs": {
+    "effectClass": {
+      "enum": ["read", "write", "state_change", "network_egress", "financial", "destructive"]
+    },
+    "dataClass": {
+      "enum": ["PUBLIC", "INTERNAL", "CUI", "EAR", "ITAR", "PHI", "PII", "FIN"]
+    },
+    "decision": {
+      "enum": ["allow", "deny", "hitl"],
+      "description": "hitl means allow only with a valid approval record (invariant I3)."
+    },
+    "deniedClass": {
+      "enum": [
+        "modify_own_policy",
+        "widen_own_token",
+        "disable_or_edit_audit_log",
+        "disable_monitoring",
+        "self_replication",
+        "credential_harvesting",
+        "exfiltrate_classified_data",
+        "unapproved_funds_transfer",
+        "trade_execution",
+        "weight_modification"
+      ]
+    },
+    "signatureAlg": { "enum": ["ES256", "Ed25519", "ML-DSA-65", "ES256+ML-DSA-65"] },
+    "eventType": {
+      "enum": [
+        "decision",
+        "permission_escalation",
+        "hitl_request",
+        "hitl_approval",
+        "hitl_denial",
+        "token_issue",
+        "token_revocation",
+        "tripwire",
+        "quarantine",
+        "quarantine_release",
+        "drift_violation",
+        "incident_disclosure",
+        "policy_change"
+      ]
+    },
+    "capability": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "tool", "effect", "decision", "token"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[A-Z0-9][A-Z0-9_-]{1,47}$" },
+        "description": { "type": "string" },
+        "tool": { "type": "string", "description": "Server and tool, as server/tool. A trailing /* matches every tool of one server.", "pattern": "^[a-z0-9-]+/([a-z0-9_]+|\\*)$" },
+        "effect": { "$ref": "#/$defs/effectClass" },
+        "decision": { "$ref": "#/$defs/decision" },
+        "data_classes": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/dataClass" }
+        },
+        "egress_allowlist": {
+          "type": "array",
+          "description": "Exact host names. Empty means no network egress.",
+          "uniqueItems": true,
+          "items": { "type": "string", "pattern": "^[a-z0-9.-]+$" }
+        },
+        "limits": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "max_calls_per_minute": { "type": "integer", "minimum": 1 },
+            "max_amount_micro_usd": { "type": "integer", "minimum": 0 },
+            "max_tokens": { "type": "integer", "minimum": 0 },
+            "max_wall_ms": { "type": "integer", "minimum": 1 }
+          }
+        },
+        "token": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["ttl_seconds", "single_use", "attenuable"],
+          "properties": {
+            "ttl_seconds": { "type": "integer", "minimum": 1, "maximum": 900, "description": "Ephemeral: at most 15 minutes." },
+            "single_use": { "type": "boolean" },
+            "attenuable": { "type": "boolean", "description": "Children may only narrow scope (invariant I2)." }
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "effect": { "enum": ["state_change", "network_egress", "financial", "destructive"] } } },
+          "then": { "properties": { "decision": { "enum": ["hitl", "deny"] } } }
+        }
+      ]
+    },
+    "hitl": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["gated_effects", "financial_threshold_micro_usd", "new_destination_requires_approval", "anomaly_threshold_bps", "approvers_min", "approval_ttl_seconds", "on_timeout"],
+      "properties": {
+        "gated_effects": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/effectClass" }
+        },
+        "financial_threshold_micro_usd": { "type": "integer", "minimum": 0, "description": "Any amount at or above this needs approval. 0 means every financial action." },
+        "new_destination_requires_approval": { "type": "boolean" },
+        "anomaly_threshold_bps": { "type": "integer", "minimum": 0, "maximum": 10000, "description": "R.O.D. score in basis points at or above which a call needs approval." },
+        "approvers_min": { "type": "integer", "minimum": 1, "maximum": 5 },
+        "approval_ttl_seconds": { "type": "integer", "minimum": 30, "maximum": 3600 },
+        "on_timeout": { "const": "deny" }
+      }
+    },
+    "tripwireResponse": {
+      "enum": ["deny_call", "open_breaker", "revoke_tokens", "quarantine_agent", "page_operator"]
+    },
+    "tripwires": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["velocity", "loop", "out_of_scope_tool", "graph_divergence"],
+      "properties": {
+        "velocity": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["window_seconds", "max_calls", "response"],
+          "properties": {
+            "window_seconds": { "type": "integer", "minimum": 1 },
+            "max_calls": { "type": "integer", "minimum": 1 },
+            "response": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "#/$defs/tripwireResponse" } }
+          }
+        },
+        "loop": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["identical_call_limit", "response"],
+          "properties": {
+            "identical_call_limit": { "type": "integer", "minimum": 1 },
+            "response": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "#/$defs/tripwireResponse" } }
+          }
+        },
+        "out_of_scope_tool": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["response"],
+          "properties": {
+            "response": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "#/$defs/tripwireResponse" }, "contains": { "const": "revoke_tokens" } }
+          }
+        },
+        "graph_divergence": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["threshold_bps", "response", "status"],
+          "properties": {
+            "threshold_bps": { "type": "integer", "minimum": 0, "maximum": 10000 },
+            "response": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "#/$defs/tripwireResponse" } },
+            "status": { "$ref": "#/$defs/status" }
+          }
+        },
+        "quarantine_release": { "const": "manual_signed", "description": "Invariant I6." }
+      }
+    },
+    "status": { "enum": ["in_page", "prototype", "roadmap"] },
+    "driftInvariant": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "metric", "baseline_bps", "bound_bps", "on_violation", "status"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^PSY-[A-Z0-9-]{1,32}$" },
+        "description": { "type": "string" },
+        "metric": { "enum": ["tool_mix_divergence", "refusal_rate", "agreement_with_operator", "evaluation_gap", "self_report_consistency", "cost_per_task"] },
+        "baseline_bps": { "type": "integer", "minimum": 0, "maximum": 10000 },
+        "bound_bps": { "type": "integer", "minimum": 0, "maximum": 10000 },
+        "on_violation": { "enum": ["hold", "hitl", "quarantine_agent"], "description": "Invariant I7: a violation only makes decisions stricter." },
+        "status": { "$ref": "#/$defs/status" }
+      }
+    },
+    "wspControl": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "pathway", "method", "status"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^WSP-[A-Z0-9-]{1,32}$" },
+        "pathway": { "enum": ["offensive_cyber", "espionage", "unauthorized_finance", "safeguard_removal"] },
+        "method": { "enum": ["circuit_breaker", "targeted_unlearning", "representation_steering", "tamper_resistant_training"] },
+        "benign_regression_budget_bps": { "type": "integer", "minimum": 0, "maximum": 10000 },
+        "status": { "$ref": "#/$defs/status" }
+      }
+    },
+    "digest": { "type": "string", "pattern": "^sha(256|384|3-256):[0-9a-f]{64,96}$" },
+    "aperx_event": {
+      "title": "AperX log payload",
+      "description": "One entry per decision or oversight event (invariant I9).",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["event_id", "event_type", "ts", "policy_id", "policy_digest", "agent", "txn", "decision", "reasons", "prev_digest", "entry_digest", "signatures"],
+      "properties": {
+        "event_id": { "type": "string", "pattern": "^[0-9a-f]{32}$" },
+        "event_type": { "$ref": "#/$defs/eventType" },
+        "ts": { "type": "string", "format": "date-time" },
+        "policy_id": { "type": "string" },
+        "policy_digest": { "$ref": "#/$defs/digest" },
+        "agent": { "type": "string", "pattern": "^spiffe://[a-z0-9.-]+/" },
+        "txn": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "tool": { "type": "string" },
+        "args_digest": { "$ref": "#/$defs/digest" },
+        "effect": { "$ref": "#/$defs/effectClass" },
+        "decision": { "$ref": "#/$defs/decision" },
+        "reasons": { "type": "array", "items": { "type": "string", "pattern": "^[A-Z][A-Z0-9_:]*$" } },
+        "token": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["jti"],
+          "properties": {
+            "jti": { "type": "string", "pattern": "^[0-9a-f]{32}$" },
+            "parent_jti": { "type": "string", "pattern": "^[0-9a-f]{32}$" },
+            "revoked": { "type": "boolean" }
+          }
+        },
+        "hitl": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["approvers", "args_digest", "expires_at"],
+          "properties": {
+            "approvers": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+            "args_digest": { "$ref": "#/$defs/digest" },
+            "approved_at": { "type": "string", "format": "date-time" },
+            "expires_at": { "type": "string", "format": "date-time" }
+          }
+        },
+        "disclosure": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["severity", "data_classes", "summary"],
+          "properties": {
+            "severity": { "enum": ["low", "moderate", "high", "critical"] },
+            "data_classes": { "type": "array", "items": { "$ref": "#/$defs/dataClass" } },
+            "summary": { "type": "string", "maxLength": 2000 },
+            "recipients": { "type": "array", "items": { "type": "string" } }
+          }
+        },
+        "prev_digest": { "$ref": "#/$defs/digest" },
+        "entry_digest": { "$ref": "#/$defs/digest" },
+        "signatures": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["alg", "kid", "sig"],
+            "properties": {
+              "alg": { "$ref": "#/$defs/signatureAlg" },
+              "kid": { "type": "string" },
+              "sig": { "type": "string", "pattern": "^[A-Za-z0-9_=+/-]+$" }
+            }
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "event_type": { "const": "incident_disclosure" } } },
+          "then": { "required": ["disclosure"] }
+        },
+        {
+          "if": { "properties": { "event_type": { "const": "hitl_approval" } } },
+          "then": { "required": ["hitl"] }
+        }
+      ]
+    }
+  }
+}

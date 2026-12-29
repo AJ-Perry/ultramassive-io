@@ -1,0 +1,20 @@
+{
+  "event_id": "4f1c2a9be07d4c3a8e5b6d7f80912a3b",
+  "event_type": "token_revocation",
+  "ts": "2027-01-04T15:02:11Z",
+  "policy_id": "are-va-tenant-demo.r1",
+  "policy_digest": "sha256:9b1f0c3e5a7d2b4f6e8a0c1d3b5f7e9a1c3e5b7d9f1a3c5e7b9d1f3a5c7e9b1d",
+  "agent": "spiffe://ultramassiveml.io/agent/triage-7",
+  "txn": "txn-20270104-0042",
+  "tool": "workspace/write_file",
+  "args_digest": "sha256:0d2f4b6a8c1e3f5d7b9a2c4e6f8b1d3a5c7e9f2b4d6a8c1e3f5b7d9a2c4e6f8b",
+  "effect": "write",
+  "decision": "deny",
+  "reasons": ["TOOL_NOT_IN_TASK", "TRIPWIRE:OUT_OF_SCOPE"],
+  "token": { "jti": "a3c5e7b9d1f3a5c7e9b1d3f5a7c9e1b3", "parent_jti": "b2d4f6a8c0e2b4d6f8a0c2e4b6d8f0a2", "revoked": true },
+  "prev_digest": "sha256:7e9a1c3e5b7d9f1a3c5e7b9d1f3a5c7e9b1d9b1f0c3e5a7d2b4f6e8a0c1d3b5f",
+  "entry_digest": "sha256:5c7e9b1d9b1f0c3e5a7d2b4f6e8a0c1d3b5f7e9a1c3e5b7d9f1a3c5e7b9d1f3a",
+  "signatures": [
+    { "alg": "ES256+ML-DSA-65", "kid": "aperx-demo-2027-01", "sig": "ZXhhbXBsZS1zaWduYXR1cmUtbm90LXJlYWw=" }
+  ]
+}
