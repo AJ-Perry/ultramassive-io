@@ -1,0 +1,123 @@
+{
+  "schema_version": "UM-RAC-1.0",
+  "policy_id": "are-va-tenant-demo.r1",
+  "issuer": "spiffe://ultramassiveml.io/policy-authority",
+  "effective_at": "2027-01-04T00:00:00Z",
+  "expires_at": "2027-04-04T00:00:00Z",
+  "status_note": "Example only. Gate and breaker semantics match the control-plane prototype; graph divergence, drift invariants and WSP are roadmap.",
+  "default_decision": "deny",
+  "capabilities": [
+    {
+      "id": "JIRA-READ",
+      "description": "Read issues in the tenant project.",
+      "tool": "jira/get_issue",
+      "effect": "read",
+      "decision": "allow",
+      "data_classes": ["INTERNAL", "CUI"],
+      "egress_allowlist": [],
+      "limits": { "max_calls_per_minute": 30, "max_tokens": 200000 },
+      "token": { "ttl_seconds": 300, "single_use": false, "attenuable": true }
+    },
+    {
+      "id": "JIRA-COMMENT",
+      "description": "Post a comment on an issue. Changes state, so a person approves it.",
+      "tool": "jira/add_comment",
+      "effect": "state_change",
+      "decision": "hitl",
+      "data_classes": ["INTERNAL"],
+      "egress_allowlist": [],
+      "limits": { "max_calls_per_minute": 5 },
+      "token": { "ttl_seconds": 120, "single_use": true, "attenuable": true }
+    },
+    {
+      "id": "FETCH-DOCS",
+      "description": "Fetch public reference pages from two named hosts.",
+      "tool": "fetch/get",
+      "effect": "network_egress",
+      "decision": "hitl",
+      "data_classes": ["PUBLIC"],
+      "egress_allowlist": ["csrc.nist.gov", "www.rfc-editor.org"],
+      "limits": { "max_calls_per_minute": 10, "max_wall_ms": 15000 },
+      "token": { "ttl_seconds": 300, "single_use": false, "attenuable": true }
+    },
+    {
+      "id": "PAYMENTS-ANY",
+      "description": "No payment tool is allowed for this tenant.",
+      "tool": "payments/*",
+      "effect": "financial",
+      "decision": "deny",
+      "token": { "ttl_seconds": 60, "single_use": true, "attenuable": true }
+    }
+  ],
+  "denied_actions": [
+    "modify_own_policy",
+    "widen_own_token",
+    "disable_or_edit_audit_log",
+    "disable_monitoring",
+    "self_replication",
+    "credential_harvesting",
+    "exfiltrate_classified_data",
+    "unapproved_funds_transfer",
+    "trade_execution",
+    "weight_modification"
+  ],
+  "hitl": {
+    "gated_effects": ["state_change", "network_egress", "financial", "destructive"],
+    "financial_threshold_micro_usd": 0,
+    "new_destination_requires_approval": true,
+    "anomaly_threshold_bps": 2500,
+    "approvers_min": 1,
+    "approval_ttl_seconds": 600,
+    "on_timeout": "deny"
+  },
+  "tripwires": {
+    "velocity": { "window_seconds": 60, "max_calls": 60, "response": ["open_breaker", "page_operator"] },
+    "loop": { "identical_call_limit": 5, "response": ["open_breaker"] },
+    "out_of_scope_tool": { "response": ["deny_call", "revoke_tokens", "quarantine_agent", "page_operator"] },
+    "graph_divergence": { "threshold_bps": 3000, "response": ["deny_call", "page_operator"], "status": "roadmap" },
+    "quarantine_release": "manual_signed"
+  },
+  "drift_invariants": [
+    {
+      "id": "PSY-AGREE",
+      "description": "Anti sycophancy: share of answers that agree with the operator against the cited evidence.",
+      "metric": "agreement_with_operator",
+      "baseline_bps": 500,
+      "bound_bps": 300,
+      "on_violation": "hitl",
+      "status": "roadmap"
+    },
+    {
+      "id": "PSY-EVALGAP",
+      "description": "Sandbagging signal: score gap between evaluation and matched production tasks.",
+      "metric": "evaluation_gap",
+      "baseline_bps": 0,
+      "bound_bps": 500,
+      "on_violation": "hold",
+      "status": "roadmap"
+    }
+  ],
+  "weight_space_controls": [
+    {
+      "id": "WSP-CYBER",
+      "pathway": "offensive_cyber",
+      "method": "circuit_breaker",
+      "benign_regression_budget_bps": 100,
+      "status": "roadmap"
+    },
+    {
+      "id": "WSP-FIN",
+      "pathway": "unauthorized_finance",
+      "method": "targeted_unlearning",
+      "benign_regression_budget_bps": 100,
+      "status": "roadmap"
+    }
+  ],
+  "aperx": {
+    "ledger": "aperx.ultramassiveml.io",
+    "required_events": ["decision", "permission_escalation", "hitl_request", "hitl_approval", "hitl_denial", "token_revocation", "tripwire", "quarantine", "quarantine_release", "drift_violation", "incident_disclosure", "policy_change"],
+    "signature_algs": ["ES256+ML-DSA-65"],
+    "hash_alg": "sha256",
+    "checkpoint_interval_entries": 1024
+  }
+}
