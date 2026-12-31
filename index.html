@@ -379,6 +379,7 @@ body #umx{bottom:auto}@media(min-width:1001px){#toasts{right:calc(30vw + 18px)}}
       <div class="metric"><span>Interval half-width</span><b id="calWidth">—</b></div>
       <div class="metric"><span>Routing floor</span><b id="calFloor">—</b></div>
       <div class="metric"><span>Finite-sample reliability</span><b id="calGuarantee">—</b></div>
+      <div class="metric"><span>SConU outlier check (SIMULATED SANDBOX)</span><b id="calSconu">waiting</b></div>
       <p class="note">Up to 512 made-up calibration samples; shedding lowers the count and widens the interval. The bounds 0 ≤ N ≤ Π ≤ 10000 always hold. The interval formula and its constants are available under NDA.</p>
     </div>
     <div class="card">
@@ -412,7 +413,24 @@ body #umx{bottom:auto}@media(min-width:1001px){#toasts{right:calc(30vw + 18px)}}
     <p class="note" id="gbCount">Simulated effects so far: 0 files read, 0 messages in the outbox, 0 records deleted.</p>
   </div>
 
-<div class="wrap"><p class="note" id="roadmapP1">Roadmap 2027, Phase 1 (SIMULATED SANDBOX): conformal outlier escalation (SConU) and a model-independent guard loop for Ωgeo, UM-ECON-3 and the EEOC breaker are built in the NOC SDK and pass their tests on synthetic data. They are not wired into this page or the gateways yet, and the Phase 1 gate has not passed. <a href="./docs/roadmap-2027-phase1.md">Phase 1 status and sources</a></p></div>
+<script id="sconuCheck">(function(){"use strict";
+/* SConU [R11] display check, SIMULATED SANDBOX. Score = band width (Pi minus N) in bps,
+   against 499 made-up calibration widths. Exact rational p = (1 + #{cal >= s}) / (n + 1).
+   p <= 1%: HITL, p <= 5%: FRONTIER, else in distribution. Display only: it does not change routing. */
+function prng(seed){var a=seed>>>0;return function(){a=(a+0x6d2b79f5)>>>0;var t=a;t=Math.imul(t^(t>>>15),t|1);t^=t+Math.imul(t^(t>>>7),t|61);return((t^(t>>>14))>>>0)/4294967296;};}
+var r=prng(2027),cal=[];for(var i=0;i<499;i++){var a=0;for(var k=0;k<4;k++)a+=r();cal.push(Math.min(10000,Math.max(0,Math.round(a/4*6000))));}
+cal.sort(function(x,y){return x-y;});
+function pValue(s){var lo=0,hi=cal.length;while(lo<hi){var m=(lo+hi)>>1;if(cal[m]<s)lo=m+1;else hi=m;}return{num:1+cal.length-lo,den:cal.length+1};}
+function verdict(p){if(p.num*10000<=100*p.den)return"HITL, p \u2264 1%";if(p.num*10000<=500*p.den)return"FRONTIER, p \u2264 5%";return"in distribution";}
+function num(id){var e=document.getElementById(id);return e?parseInt(e.textContent,10):NaN;}
+function update(){var o=document.getElementById("calSconu");if(!o)return;var n=num("calN"),pi=num("calPi");
+if(!(n>=0&&pi>=n&&pi<=10000)){o.textContent="waiting";return;}
+var p=pValue(pi-n);o.textContent="p = "+(p.num/p.den).toFixed(3)+" \u00b7 "+verdict(p);}
+window.UMSConU={pValue:pValue,verdict:verdict,update:update,calSize:cal.length};
+function start(){update();if(typeof MutationObserver==="function"){var mo=new MutationObserver(update);["calN","calPi"].forEach(function(id){var e=document.getElementById(id);if(e)mo.observe(e,{childList:true,characterData:true,subtree:true});});}}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",start);else start();
+})();</script>
+<div class="wrap"><p class="note" id="roadmapP1">Roadmap 2027, Phase 1 (SIMULATED SANDBOX): conformal outlier escalation (SConU) and a model-independent guard loop for Ωgeo, UM-ECON-3 and the EEOC breaker are built in the NOC SDK and pass their tests on synthetic data. The SConU check above shows its verdict for the current interval, on made-up calibration data, and does not change routing. Neither is wired into the gateways yet, and the Phase 1 gate has not passed. <a href="./docs/roadmap-2027-phase1.md">Phase 1 status and sources</a></p></div>
 </section>
 
 <section id="gsp-matrix">
