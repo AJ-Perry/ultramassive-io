@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: blob:; font-src 'none'; connect-src 'none'; media-src 'none'; object-src 'none'; child-src 'none'; frame-src 'none'; worker-src 'none'; form-action mailto:; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: blob:; font-src 'none'; connect-src 'none'; media-src 'self'; object-src 'none'; child-src 'none'; frame-src 'none'; worker-src 'none'; form-action mailto:; base-uri 'none'">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230A2246'/%3E%3Cpath d='M4 16H12M12 16 24 6M12 16H28M12 16 24 26' fill='none' stroke='%23fff' stroke-width='2.4'/%3E%3C/svg%3E">
 <link rel="canonical" href="https://ultramassive.ml/">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -308,6 +308,18 @@ body #umx{bottom:auto}@media(min-width:1001px){#toasts{right:calc(30vw + 18px)}}
 @media(min-width:761px) and (max-width:1100px){#dock .nlink i{display:none}}
 @media(max-width:760px){#dock .nlink{padding:0 2px;font-size:12px;text-align:center}}
 </style>
+<style>
+.ivid{max-width:1120px;margin:36px auto 8px;padding:0}
+.ivid-frame{border:1px solid var(--um-ink);background:#050B18;aspect-ratio:16/9;overflow:hidden}
+.ivid-frame video{display:block;width:100%;height:100%;background:#050B18}
+.ivid figcaption{padding:12px 2px 0}
+.ivid figcaption>b{display:block;font:700 17px/1.3 var(--um-serif);color:var(--um-ink)}
+.ivid figcaption>span{display:block;max-width:76ch;font:400 14.5px/1.55 var(--um-sans);color:var(--um-prose)}
+.ivid details{margin-top:8px;max-width:76ch;font:400 14px/1.6 var(--um-sans);color:var(--um-prose)}
+.ivid summary{cursor:pointer;font:600 12.5px/1.4 var(--um-mono);color:var(--um-cobalt);letter-spacing:.03em}
+.ivid summary:focus-visible{outline:2px solid var(--um-cobalt);outline-offset:2px}
+.ivid details p{margin:6px 0 0}
+</style>
 </head>
 <body>
 <div class="fam" role="navigation" aria-label="UltraMassive sites"><span class="fam-m"><svg width="30" height="30" viewBox="0 0 30 30" fill="none" aria-hidden="true">
@@ -356,6 +368,11 @@ body #umx{bottom:auto}@media(min-width:1001px){#toasts{right:calc(30vw + 18px)}}
       <details><summary>How to read this figure</summary><p>Select a tier or gateway to inspect it in the flight recorder. Each closed curve is a jurisdiction boundary. A wider line is a stronger trail (real integers, simulated latency and carbon). A crimson ring is a blocked crossing, an emerald ring is a signed antibody, and amber flakes are shed samples. The points circling the tiers are the simulated agents, amber when they are on HOLD. A white arc on a gateway is its share in the evolved routing policy.</p></details>
     </div>
   </div>
+<figure class="ivid" id="intro-film" aria-labelledby="ividTitle">
+<div class="ivid-frame"><video controls preload="none" playsinline poster="media/are-intro-poster.jpg" aria-label="A.R.E., in brief, narrated intro film"><source src="media/are-intro.mp4" type="video/mp4"></video></div>
+<figcaption><b id="ividTitle">A.R.E., in brief</b><span>How the Autotelic Routing Engine calibrates each workload, enforces jurisdiction locks and seals every routing decision. About 90 seconds. The narration is an AI voice, and the captions are part of the picture.</span>
+<details><summary>Transcript</summary><p>Where an AI job runs can matter as much as what it returns. A.R.E., the Autotelic Routing Engine, is the routing layer of the UltraMassive Ecosystem. It sends each job only where it is allowed to run. UM-CAL-2 turns each workload into an interval of necessity and possibility. The router then picks the lowest cost tier that is capable enough, and allowed where the data may go. Twelve sovereign gateways enforce hard jurisdiction locks. An ITAR payload can only ever terminate in US-VA, and if no compliant enclave is open, dispatch halts cleanly. Before routing, a statistical guard separates human from synthetic data. A poisoning wave is quarantined, and a 30-day appeal opens. Every rule compiles to policy as code, in OPA Rego and JSON, with a compliance PDF that carries the policy hash. Each routing decision carries a signed seal, and Control and AperX recompute its verdict. For autonomous agents, capability tokens are scoped to one task, and human approval gates fail closed. A missing approval means deny. It all runs in your browser, with no external requests, and 33 self-tests you can run yourself. A.R.E. Sends each job only where it is allowed to run.</p></details></figcaption>
+</figure>
 </section>
 
 <section id="calibration">
