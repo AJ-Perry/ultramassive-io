@@ -307,6 +307,30 @@ body #umx{bottom:auto}@media(min-width:1001px){#toasts{right:calc(30vw + 18px)}}
 @media(max-width:899px){.rac{grid-template-columns:minmax(0,1fr)}.rac-a:nth-child(odd){border-right:0}.rac-a:nth-last-child(2){border-bottom:1px solid var(--um-line)}}
 @media(min-width:761px) and (max-width:1100px){#dock .nlink i{display:none}}
 @media(max-width:760px){#dock .nlink{padding:0 2px;font-size:12px;text-align:center}}
+
+.rp{border:1px solid var(--um-ink);background:#fff;color:var(--um-prose);min-width:0;scroll-margin-top:calc(var(--hdrH,54px) + 16px)}
+.rp-head{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:12px 36px;padding:20px 24px 18px;border-bottom:1px solid var(--um-line)}.rp-head>div{flex:1 1 420px;min-width:0;max-width:74ch}
+.rp-head h3{margin:0;padding:0;border:0;background:none;display:block;font:700 26px/1.2 var(--um-serif);letter-spacing:-.015em;color:var(--um-ink);text-wrap:balance}.rp-head p{margin-top:8px;font-size:15px;line-height:1.6}
+.rp code{font:500 .92em var(--um-mono);color:var(--um-ink)}
+.rp-status{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:5px 0 0;padding:0}.rp-status li{padding:2px 8px;border:1px solid currentColor;font:600 11.5px/1.6 var(--um-sans);color:var(--um-prose);white-space:nowrap}.rp-status li:first-child{color:var(--um-amber)}
+.rp h4{margin:0 0 8px;font:700 16px/1.35 var(--um-serif);color:var(--um-ink)}
+.rp pre{margin:0;padding:12px 14px;max-height:none;overflow-x:auto;white-space:pre;overflow-wrap:normal;border:1px solid var(--um-line);background:var(--um-draft);font:400 12.5px/1.65 var(--um-mono);color:var(--um-ink)}
+#rpInstall{white-space:pre-wrap;overflow-wrap:anywhere}
+.rp pre.rp-out{border-top:0;border-left:3px solid var(--um-cobalt);background:#fff}
+.rp-foot{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px 32px;padding:20px 24px 22px;border-top:1px solid var(--um-line)}.rp-foot>*{min-width:0}
+.rp-act{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px}.rp-act .btn{min-height:40px}
+.rp-spec{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-self:start;margin:0;border:1px solid var(--um-ink)}.rp-spec div{padding:8px 12px 9px;min-width:0;border-bottom:1px solid var(--um-line)}.rp-spec div:nth-child(odd){border-right:1px solid var(--um-line)}.rp-spec div:nth-last-child(-n+2){border-bottom:0}.rp-spec dt{font:600 11.5px/1.5 var(--um-sans);color:var(--um-prose)}.rp-spec dd{margin:0;font:500 13.5px/1.5 var(--um-mono);color:var(--um-ink)}
+.rp-note{padding:0 24px 20px;max-width:100ch;font-size:13.5px;line-height:1.6}
+.rp{margin-top:16px}
+.rp-run{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr)}.rp-run>div{min-width:0;padding:20px 24px 22px}.rp-run>div+div{border-left:1px solid var(--um-line)}
+.rp-plate{padding:14px 12px 4px;background:linear-gradient(160deg,var(--um-plate-a),var(--um-plate-b));box-shadow:inset 0 0 0 1px #071A36,inset 0 0 0 6px var(--um-plate-a),inset 0 0 0 7px var(--um-plate-line)}.rp-plate svg{display:block;width:100%;max-width:520px;height:auto;margin:0 auto}.rp-plate text{font:500 12.5px var(--um-mono);fill:#DCE8F8}.rp-plate path{fill:none;stroke-width:1.6}.rp-plate .rp-ax{stroke:#93C5FD80;stroke-width:1}.rp-plate .rp-t1{stroke:var(--um-sky);stroke-dasharray:5 4}.rp-plate .rp-t2{stroke:#fff;fill:#ffffff24}.rp-plate .rp-tk{stroke:var(--um-amber-p);fill:#ffc27a24}.rp-plate .rp-tkl{fill:var(--um-amber-p)}.rp-plate .rp-gd{stroke:var(--um-sky);stroke-width:1;stroke-dasharray:2 3}.rp-plate .rp-pt{fill:#fff}
+.rp-tb{width:100%;margin-top:12px;border-collapse:collapse;font-size:13.5px;line-height:1.45}.rp-tb caption{padding-bottom:6px;text-align:left;font-size:13.5px;line-height:1.55}.rp-tb th,.rp-tb td{padding:7px 14px 7px 0;border-top:1px solid var(--um-line);text-align:left;font-weight:400;vertical-align:top}.rp-tb thead th{border-top:0;font:600 12px/1.4 var(--um-sans);color:var(--um-prose)}.rp-tb tbody th,.rp-tb .n{font:500 12.5px/1.55 var(--um-mono);color:var(--um-ink);white-space:nowrap}
+.rp-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--um-line)}.rp-two>div{min-width:0;padding:16px 24px 18px;box-shadow:inset 5px 0 0 var(--um-emerald)}.rp-two>div+div{border-left:1px solid var(--um-line);box-shadow:inset 5px 0 0 var(--um-amber)}.rp-two b{display:block;font:700 21px/1.3 var(--um-serif);color:var(--um-emerald)}.rp-two>div+div b{color:var(--um-amber)}.rp-two p{margin-top:3px;font-size:14.5px;line-height:1.55}.rp-two h4{margin-bottom:2px;font:600 13px/1.5 var(--um-sans);color:var(--um-prose)}
+@media(max-width:1240px){.rp-run{grid-template-columns:minmax(0,1fr)}.rp-run>div+div{border-left:0;border-top:1px solid var(--um-line)}}
+@media(max-width:760px){.rp-run>div{padding:18px 16px}.rp-two>div{padding:16px 16px 16px 20px}}
+@media(max-width:360px){.rp-tb th,.rp-tb td{padding-right:7px}.rp-tb{font-size:12.5px}.rp-tb tbody th,.rp-tb .n{font-size:11.5px}}
+@media(max-width:560px){.rp-two{grid-template-columns:minmax(0,1fr)}.rp-two>div+div{border-left:0;border-top:1px solid var(--um-line)}}
+@media(max-width:760px){.rp-head,.rp-foot{padding-left:16px;padding-right:16px}.rp-note{padding-left:16px;padding-right:16px}.rp-foot{grid-template-columns:minmax(0,1fr)}.rp-head>div{flex-basis:100%}.rp-status{margin-top:0}.rp-act .btn{flex:1 1 auto}}
 </style>
 <style>
 .ivid{max-width:1120px;margin:36px auto 8px;padding:0}
@@ -690,6 +714,49 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
     <div class="sdkpanel" id="sdkPy"><pre id="sdkPyCode"></pre><div class="btnrow"><button class="btn btn-cy btn-sm" data-copy="sdkPyCode">COPY</button></div></div>
     <div class="sdkpanel" id="sdkRego"><pre id="sdkRegoCode"></pre><div class="btnrow"><button class="btn btn-cy btn-sm" data-copy="sdkRegoCode">COPY</button></div></div>
   </div>
+  <div class="rp" id="r-package">
+<div class="rp-head"><div><h3>Evaluate a routing decision in R</h3><p>The <code>aperx</code> package scores each permitted tier by the possibility and necessity that its capability exceeds the task, then takes the cheapest tier that clears both thresholds. It is a separate evaluation package, not the engine behind this page.</p></div><ul class="rp-status" aria-label="Release status"><li>Pre-release</li><li>Not on CRAN</li><li>Not independently audited</li></ul></div>
+<div class="rp-run">
+<div><h4>One request, two jurisdictions</h4>
+<pre id="rpRoute" tabindex="0" role="group" aria-label="R routing example">library(aperx)
+
+tiers &lt;- data.frame(
+  tier = c("NANO", "STANDARD"), geo = "US-MI",
+  cap_low = c(0.15, 0.45), cap_core = c(0.30, 0.70),
+  cap_high = c(0.45, 0.85), cost_1k = c(0.1, 0.5)
+)
+task &lt;- c(0.2, 0.4, 0.5)
+
+route &lt;- aperx_route_request(task, "US-MI", tiers)
+route[c("status", "tier")] |&gt; str()
+
+held &lt;- aperx_route_request(task, "EU-DE", tiers)
+held[c("status", "reason")] |&gt; str()</pre>
+<pre class="rp-out" tabindex="0" role="group" aria-label="Output of the routing example">List of 2
+ $ status: chr "DISPATCHED"
+ $ tier  : chr "STANDARD"
+List of 2
+ $ status: chr "HELD"
+ $ reason: chr "BOUNDARY_BREACH_PREVENTED"</pre>
+<div class="rp-act"><button class="btn" type="button" data-copy="rpRoute">Copy example</button></div></div>
+<div><h4>Why STANDARD was selected</h4>
+<div class="rp-plate"><svg viewBox="0 0 400 236" role="img" aria-labelledby="rpFigT rpFigD"><title id="rpFigT">Task complexity against two tier capabilities</title><desc id="rpFigD">Three triangular fuzzy numbers on a scale from 0 to 1. The task peaks at 0.4, NANO at 0.3 and STANDARD at 0.7. The falling edge of NANO crosses the rising edge of the task at height 0.714.</desc>
+<path class="rp-ax" d="M24 196H376M24 196v5M112.0 196v5M200.0 196v5M288.0 196v5M376 196v5"/>
+<path class="rp-t1" d="M76.8 196L129.6 46L182.4 196"/><path class="rp-t2" d="M182.4 196L270.4 46L323.2 196"/><path class="rp-tk" d="M94.4 196L164.8 46L200.0 196"/>
+<path class="rp-gd" d="M144.7 88.9H24"/><circle class="rp-pt" cx="144.7" cy="88.9" r="4"/>
+<text x="123.6" y="36" text-anchor="end">NANO</text><text class="rp-tkl" x="164.8" y="36" text-anchor="middle">task</text><text x="270.4" y="36" text-anchor="middle">STANDARD</text><text x="24" y="81.9">0.714</text>
+<text x="24" y="220" text-anchor="middle">0</text><text x="200.0" y="220" text-anchor="middle">0.5</text><text x="376" y="220" text-anchor="middle">1</text></svg></div>
+<table class="rp-tb"><caption>Default thresholds: possibility at least 0.5, necessity at least 0.3.</caption><thead><tr><th scope="col">Tier</th><th scope="col">Cost</th><th scope="col">Pi</th><th scope="col">N</th><th scope="col">Result</th></tr></thead><tbody><tr><th scope="row">NANO</th><td class="n">0.1</td><td class="n">0.714</td><td class="n">0.286</td><td>Cheaper, but necessity is under the floor</td></tr><tr><th scope="row">STANDARD</th><td class="n">0.5</td><td class="n">1.000</td><td class="n">1.000</td><td>Selected</td></tr></tbody></table></div>
+</div>
+<div class="rp-two"><div><h4>Permitted jurisdiction: US-MI</h4><b>Dispatched to STANDARD</b><p>Both tiers are permitted. One clears both thresholds.</p></div><div><h4>Permitted jurisdiction: EU-DE</h4><b>Held</b><p>Neither tier runs there. The request is never redirected to another jurisdiction.</p></div></div>
+<div class="rp-foot">
+<div><h4>Install from GitHub</h4>
+<pre id="rpInstall" tabindex="0" role="group" aria-label="Install command">remotes::install_github("UltraMassive-ML/aperx-r", subdir = "aperx")</pre>
+<div class="rp-act"><a class="btn btn-pri" href="https://github.com/UltraMassive-ML/aperx-r" target="_blank" rel="noopener noreferrer">View source on GitHub</a><button class="btn" type="button" data-copy="rpInstall">Copy command</button></div></div>
+<dl class="rp-spec"><div><dt>Version</dt><dd>0.1.0</dd></div><div><dt>License</dt><dd>MIT</dd></div><div><dt>R</dt><dd>4.3 or later</dd></div><div><dt>Status</dt><dd>Pre-release</dd></div></dl>
+</div>
+<p class="rp-note">The package can also record decisions in a signed ledger: see <a href="https://aperx.ultramassiveml.io/#r-receipts" data-rp-hash="r-receipts" target="_blank" rel="noopener">the receipt example on AperX</a>. An optional companion, <code>aperxpq</code>, adds post-quantum signatures and key encapsulation and needs Rust 1.89 or later. Neither package is a FIPS 140 validated module.</p>
+</div>
 </section>
 
 <section id="audit-nda">
@@ -1083,5 +1150,6 @@ Subject to final legal counsel review.`);location.href="mailto:info@ultramassive
 <p class="ckl">Stored by this site now: <code id="cookieNow">nothing</code></p><p class="ckl" id="cookieMsg" role="status"></p>
 <div class="ckb"><button type="button" class="btn btn-pri" id="cookieSave">Save choices</button><button type="button" class="btn" id="cookieOff">Turn off and delete</button><button type="submit" class="btn">Close</button></div></form></dialog>
 <script>(()=>{const t=e=>document.getElementById(e),s="um_prefs",a=t("cookieDialog"),i=t("cookieNotice"),c=t("cQuality"),l=t("cPhys"),k=[...document.querySelectorAll(".dprBtn")],u=t("physicsBtn"),g={eco:"1",std:"1.5",ultra:"2"},r=()=>{try{return document.cookie}catch{return""}},d=e=>{const o=new RegExp("(?:^|; )"+s+"=q:(eco|std|ultra)\\|m:(on|off)(?:;|$)").exec(e);return o&&{q:o[1],m:o[2]}},p=(e,o)=>{try{document.cookie=s+"="+e+"; Path=/; Max-Age="+o+"; SameSite=Lax"+(location.protocol==="https:"?"; Secure":"")}catch{}},v=()=>l?l.checked:!/PAUSED/.test(u.textContent),h=()=>({q:c?c.value:Object.keys(g).find(e=>k.some(o=>o.classList.contains("on")&&o.dataset.dpr===g[e]))||"std",m:v()&&!document.documentElement.classList.contains("um-still")?"on":"off"});let E=!1;function L({q:e,m:o}){E=!0,h().q!==e&&(c?(c.value=e,c.dispatchEvent(new Event("change",{bubbles:!0}))):k.find(n=>n.dataset.dpr===g[e]).click()),document.documentElement.classList.toggle("um-still",o==="off"),v()!==(o==="on")&&(l||u).click(),E=!1}const S=()=>{const e=h();return p("q:"+e.q+"|m:"+e.m,180*86400),!!d(r())},y=()=>(p("",0),!d(r()));function w(e=""){const o=h(),n=d(r());t("cookieQ").value=o.q,t("cookieM").value=o.m,t("cookiePref").checked=!!n,t("cookieNow").textContent=n?s+"=q:"+n.q+"|m:"+n.m:"nothing",t("cookieMsg").textContent=e,i.hidden=i.hidden||!!n}const b="This browser or viewer blocks cookies, so nothing was stored. The settings apply until you close the page.",x=e=>{w(e),a.open||a.showModal()};document.querySelectorAll("[data-cookies]").forEach(e=>e.addEventListener("click",()=>x())),t("cookieNo").addEventListener("click",()=>{y(),i.hidden=!0}),t("cookieYes").addEventListener("click",()=>{const e=S();i.hidden=!0,e||x(b)}),t("cookieSave").addEventListener("click",()=>{const e=t("cookiePref").checked;L({q:t("cookieQ").value,m:t("cookieM").value}),i.hidden=!0;const o=e?S():y();w(e?o?"Saved. This site will remember these settings for 180 days.":b:"Settings applied for this visit. No cookie is stored.")}),t("cookieOff").addEventListener("click",()=>{y(),i.hidden=!0,w("Cookies are off, and nothing is stored. The notice will show again next visit, because remembering this answer would take a cookie.")});const m=e=>{!E&&!a.contains(e.target)&&d(r())&&setTimeout(()=>{const o=d(r()),n=h();(e.target===l||e.target===u)&&(document.documentElement.classList.remove("um-still"),n.m=v()?"on":"off"),o&&(o.q!==n.q||o.m!==n.m)&&p("q:"+n.q+"|m:"+n.m,180*86400)},0)};c&&c.addEventListener("change",m),l&&l.addEventListener("change",m),u&&u.addEventListener("click",m),k.forEach(e=>e.addEventListener("click",m));const q=d(r());q&&L(q),i.hidden=!!q})(),addEventListener("hashchange",()=>{const t=location.hash,s=/^#[\w-]+$/.test(t)&&document.getElementById(t.slice(1));if(!s)return;let f=scrollY,a=0;const i=setInterval(()=>{if(a=scrollY===f?a+1:0,f=scrollY,location.hash!==t)return clearInterval(i);if(a<3)return;clearInterval(i);const c=s.getBoundingClientRect();c.height&&(c.top>innerHeight||c.bottom<0)&&s.scrollIntoView()},60)});</script>
+<script>document.querySelectorAll("a[data-rp-hash]").forEach(a=>{const f=()=>{a.hash=a.dataset.rpHash};f(),addEventListener("load",f),a.addEventListener("click",e=>{f(),e.stopPropagation()})});</script>
 </body>
 </html>
